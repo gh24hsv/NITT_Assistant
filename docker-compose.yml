@@ -1,0 +1,20 @@
+# Local services: PostgreSQL 16 with pgvector, bound to localhost only.
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_USER: ${NITT_DB_USER:?set NITT_DB_USER in .env}
+      POSTGRES_PASSWORD: ${NITT_DB_PASSWORD:?set NITT_DB_PASSWORD in .env}
+      POSTGRES_DB: ${NITT_DB_NAME:?set NITT_DB_NAME in .env}
+    ports:
+      - "127.0.0.1:${NITT_DB_PORT:-55432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:

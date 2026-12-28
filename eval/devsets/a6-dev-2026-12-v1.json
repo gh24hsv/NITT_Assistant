@@ -1,0 +1,1732 @@
+{
+ "subset_id": "a6-dev-2026-12-v1",
+ "created": "2026-12-05",
+ "provenance": "unvalidated_draft",
+ "purpose": "A6 development and processing experiments only. Hand-picked to cover layouts and document types; deliberately not a random sample. Never an evaluation corpus and never a source of benchmark gold without H verification.",
+ "source_runs": [
+  "pilot-2026-12-05-r1",
+  "pilot-2026-12-05-r2"
+ ],
+ "selection_method": "Features measured read-only on all 904 unique pilot objects (PDF page count, text chars per page, pages with < 50 text chars, PyMuPDF table detections on the first 5 pages; HTML <table> count). Documents chosen per required class, preferring difficult layouts, then resolved to one manifest record each (first run that fetched the object). Raw objects are referenced by sha256 in $NITT_DATA_DIR/objects/sha256/, never copied.",
+ "tag_basis": "media type, category, 'scanned' (>= half of pages with < 50 text chars), 'long' (>= 20 pages) and most 'table' tags are measured; 'multi_level_header', 'footnotes', 'eligibility', 'procedure' and version_family tags come from file names and titles and are not yet confirmed by inspection. Version families are grouped by file name; whether one document supersedes another is NOT asserted.",
+ "counts": {
+  "documents": 93,
+  "by_media_type": {
+   "text/html": 30,
+   "application/pdf": 63
+  },
+  "by_tag": {
+   "pdf": 63,
+   "table": 35,
+   "html": 30,
+   "fees": 25,
+   "html_table": 13,
+   "regulations": 12,
+   "procedure": 11,
+   "long": 11,
+   "office": 9,
+   "admissions": 9,
+   "scanned": 9,
+   "navigation": 8,
+   "hostel": 8,
+   "scholarships": 8,
+   "calendar": 8,
+   "circular": 6,
+   "students": 5,
+   "ordinary": 4,
+   "circulars": 3,
+   "examinations": 3,
+   "form": 3,
+   "department": 2,
+   "contacts": 2,
+   "multi_level_header": 2,
+   "historical": 2,
+   "eligibility": 2,
+   "academics": 2,
+   "footnotes": 1
+  },
+  "version_families": {
+   "mba_fee": 4,
+   "btech_fee": 3,
+   "phd_fee": 2,
+   "semester_fee": 3,
+   "fee_circular": 2,
+   "hostel_fee": 3,
+   "btech_regulations": 3,
+   "pg_regulations": 2,
+   "ms_regulations": 2,
+   "institute_calendar": 2,
+   "btech_academic_calendar": 2,
+   "holidays": 2,
+   "josaa_ranks": 2,
+   "recal_scholarship": 2
+  }
+ },
+ "documents": [
+  {
+   "raw_sha256": "8883d8cd2005b3914db9a12d1d66f06342be0344968acac4c67d9328d188683b",
+   "canonical_url": "https://www.nitt.edu/",
+   "media_type": "text/html",
+   "byte_size": 70124,
+   "category": "other",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 2,
+   "fetched_at": "2026-12-05T09:45:31.487192Z",
+   "tags": [
+    "html",
+    "ordinary",
+    "navigation"
+   ],
+   "rationale": "Home page: navigation-heavy template, few facts; tests template removal (SPEC 4.2)"
+  },
+  {
+   "raw_sha256": "9d5c580f8b2fec1ceee78f7c889bf380972e220ab761adb733865786aeeb6e64",
+   "canonical_url": "https://www.nitt.edu/home/about/nitt/",
+   "media_type": "text/html",
+   "byte_size": 51235,
+   "category": "other",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 390,
+   "fetched_at": "2026-12-05T09:47:21.116867Z",
+   "tags": [
+    "html",
+    "ordinary"
+   ],
+   "rationale": "About NITT: plain prose page"
+  },
+  {
+   "raw_sha256": "a24deea43a16e1195b2f9ba75452b85b2ad119a51d3d1fb118fca3c12ffd2e00",
+   "canonical_url": "https://www.nitt.edu/home/about/ataglance/",
+   "media_type": "text/html",
+   "byte_size": 61653,
+   "category": "other",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 318,
+   "fetched_at": "2026-12-05T09:46:50.067853Z",
+   "tags": [
+    "html",
+    "ordinary",
+    "html_table"
+   ],
+   "rationale": "At a glance: statistics in HTML tables"
+  },
+  {
+   "raw_sha256": "ddb897e2c2f67c222f5b03b3db1c54e68c18b58282dd6059c113273f09029803",
+   "canonical_url": "https://www.nitt.edu/home/academics/",
+   "media_type": "text/html",
+   "byte_size": 55294,
+   "category": "academics",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 53,
+   "fetched_at": "2026-12-05T09:45:32.975404Z",
+   "tags": [
+    "html",
+    "ordinary",
+    "navigation"
+   ],
+   "rationale": "Academics section index page"
+  },
+  {
+   "raw_sha256": "3a959441ef499ba3586b231ff3b57034f0797bf22185a4593dacd302f5b7e364",
+   "canonical_url": "https://www.nitt.edu/academics/departments/ece",
+   "media_type": "text/html",
+   "byte_size": 65908,
+   "category": "departments",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 604,
+   "fetched_at": "2026-12-05T09:48:51.616603Z",
+   "tags": [
+    "html",
+    "department"
+   ],
+   "rationale": "ECE department landing page (department pages were absent from r1)"
+  },
+  {
+   "raw_sha256": "10c6c736abe98760d15c6cdbe5ce5851e7bc1bc0bcdd1489ab34d9c8a7f7053d",
+   "canonical_url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "media_type": "text/html",
+   "byte_size": 98549,
+   "category": "departments",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 986,
+   "fetched_at": "2026-12-05T09:52:37.983622Z",
+   "tags": [
+    "html",
+    "department",
+    "html_table"
+   ],
+   "rationale": "Faculty profile page with 18 tables (department long tail)"
+  },
+  {
+   "raw_sha256": "dacac2a11b844989ae9bc4676ea4f404885b2bb2784beb793af22025d062ba6b",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/",
+   "media_type": "text/html",
+   "byte_size": 67643,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 42,
+   "fetched_at": "2026-12-05T09:19:49.639424Z",
+   "tags": [
+    "html",
+    "fees",
+    "navigation"
+   ],
+   "rationale": "Fee section hub: links to current and previous fee documents"
+  },
+  {
+   "raw_sha256": "1b3d22fa5874f2edd013b49feb69a15bd64129f28e7a82906378817dcc9fb846",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/",
+   "media_type": "text/html",
+   "byte_size": 80504,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 184,
+   "fetched_at": "2026-12-05T09:20:18.863100Z",
+   "tags": [
+    "html",
+    "fees",
+    "navigation"
+   ],
+   "rationale": "UG fee structure listing page"
+  },
+  {
+   "raw_sha256": "a4d8891367afa4f8add99d6535fc476999b6cf47536b843c91a6437f1e2a4094",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/",
+   "media_type": "text/html",
+   "byte_size": 89909,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 188,
+   "fetched_at": "2026-12-05T09:20:19.871364Z",
+   "tags": [
+    "html",
+    "fees",
+    "navigation"
+   ],
+   "rationale": "PG fee structure listing page"
+  },
+  {
+   "raw_sha256": "8e7e4b068a18c04e97124d721a02fa594e89c062cd5cf3e34b4dc11d31304fa2",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/administration/",
+   "media_type": "text/html",
+   "byte_size": 50373,
+   "category": "hostel",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 391,
+   "fetched_at": "2026-12-05T09:23:45.098136Z",
+   "tags": [
+    "html",
+    "hostel",
+    "office",
+    "html_table"
+   ],
+   "rationale": "Hostel administration: wardens and contacts in 3 tables"
+  },
+  {
+   "raw_sha256": "4c390d56d334a9aa57a2f64e3a1ddb7d5804c15ab37be0a28e898807382ac885",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/hostels/",
+   "media_type": "text/html",
+   "byte_size": 54029,
+   "category": "hostel",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 387,
+   "fetched_at": "2026-12-05T09:23:44.138205Z",
+   "tags": [
+    "html",
+    "hostel",
+    "html_table"
+   ],
+   "rationale": "Hostels list table"
+  },
+  {
+   "raw_sha256": "42466d6c661d84975ab2904bf901c554343067bef690b26542ce225e125c58aa",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/messes/",
+   "media_type": "text/html",
+   "byte_size": 49732,
+   "category": "hostel",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 395,
+   "fetched_at": "2026-12-05T09:23:46.258276Z",
+   "tags": [
+    "html",
+    "hostel",
+    "html_table"
+   ],
+   "rationale": "Messes page with table"
+  },
+  {
+   "raw_sha256": "4d92586cdd1c4a2ad6a502b06cb9ba07471fea7072f1a15d3eb9dfdd9a59c18d",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/rules/",
+   "media_type": "text/html",
+   "byte_size": 44952,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 400,
+   "fetched_at": "2026-12-05T09:23:47.442459Z",
+   "tags": [
+    "html",
+    "hostel",
+    "regulations"
+   ],
+   "rationale": "Hostel rules page"
+  },
+  {
+   "raw_sha256": "bd94f97770acdf51185b6be5c092e5333a8d337f14244fb1fc22cec2cbf81ff0",
+   "canonical_url": "https://www.nitt.edu/home/administration/office1/",
+   "media_type": "text/html",
+   "byte_size": 52298,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 778,
+   "fetched_at": "2026-12-05T09:50:38.728798Z",
+   "tags": [
+    "html",
+    "office",
+    "html_table"
+   ],
+   "rationale": "Administration offices: holders and contacts in 3 tables"
+  },
+  {
+   "raw_sha256": "a3ff5af955a27882cb5aa177e71f6ec74da89c40a8a8634e9ca338d639bba877",
+   "canonical_url": "https://www.nitt.edu/home/academics/contact_details/",
+   "media_type": "text/html",
+   "byte_size": 96083,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 703,
+   "fetched_at": "2026-12-05T09:49:46.329338Z",
+   "tags": [
+    "html",
+    "office",
+    "contacts",
+    "html_table"
+   ],
+   "rationale": "Academic section contact details"
+  },
+  {
+   "raw_sha256": "4700acd6fce222acdb6ae8d3e8b13bdf455d34bafdbac6201bc8fdd6fa6d62fb",
+   "canonical_url": "https://www.nitt.edu/home/academics/office/",
+   "media_type": "text/html",
+   "byte_size": 62199,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 660,
+   "fetched_at": "2026-12-05T09:49:28.814208Z",
+   "tags": [
+    "html",
+    "office",
+    "html_table"
+   ],
+   "rationale": "Academic office page"
+  },
+  {
+   "raw_sha256": "ee42372892e0ef2dae92448a0c3d08d82be1864863ba1e10a2d62fa175b5014e",
+   "canonical_url": "https://www.nitt.edu/home/administration/hods/",
+   "media_type": "text/html",
+   "byte_size": 52621,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 543,
+   "fetched_at": "2026-12-05T09:48:05.699515Z",
+   "tags": [
+    "html",
+    "office"
+   ],
+   "rationale": "Heads of departments list"
+  },
+  {
+   "raw_sha256": "b9bec0ec810c0bc57ac8e3791857e83abb058888b032b19b78b706942d7bf5d3",
+   "canonical_url": "https://www.nitt.edu/home/administration/bog/",
+   "media_type": "text/html",
+   "byte_size": 48754,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 377,
+   "fetched_at": "2026-12-05T09:47:16.104999Z",
+   "tags": [
+    "html",
+    "office"
+   ],
+   "rationale": "Board of Governors page"
+  },
+  {
+   "raw_sha256": "7f080a446f5d4e4ae957688c6b271cae02f3b4192d585a015d513a31705c1ba6",
+   "canonical_url": "https://www.nitt.edu/home/students/office/",
+   "media_type": "text/html",
+   "byte_size": 59258,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1062,
+   "fetched_at": "2026-12-05T09:53:21.882162Z",
+   "tags": [
+    "html",
+    "office",
+    "students",
+    "html_table"
+   ],
+   "rationale": "Students office (Dean Students) page with 7 tables"
+  },
+  {
+   "raw_sha256": "586c9255956414f29b174b2030ead3643cdc376e44a6f57976dc72f14e585594",
+   "canonical_url": "https://www.nitt.edu/students/facilitiesnservices/hospital/",
+   "media_type": "text/html",
+   "byte_size": 82073,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 595,
+   "fetched_at": "2026-12-05T09:48:43.397039Z",
+   "tags": [
+    "html",
+    "students",
+    "procedure",
+    "html_table"
+   ],
+   "rationale": "Hospital services: timings and contacts in 10 tables"
+  },
+  {
+   "raw_sha256": "9a6893d306b7b200cd1da21e2257ee0971ee0a6d0870aa2ec322e4c051107e2d",
+   "canonical_url": "https://www.nitt.edu/students/facilitiesnservices/firstyearcoordinator/",
+   "media_type": "text/html",
+   "byte_size": 69128,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 684,
+   "fetched_at": "2026-12-05T09:49:43.757150Z",
+   "tags": [
+    "html",
+    "students",
+    "procedure"
+   ],
+   "rationale": "First-year coordinator page"
+  },
+  {
+   "raw_sha256": "37794ecbb25b70d0557c97611881362dbbbb712315fdf48a9a94d5c28a36f898",
+   "canonical_url": "https://www.nitt.edu/home/students/orientation/",
+   "media_type": "text/html",
+   "byte_size": 46884,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1231,
+   "fetched_at": "2026-12-05T09:54:43.809630Z",
+   "tags": [
+    "html",
+    "students",
+    "procedure"
+   ],
+   "rationale": "Student orientation page"
+  },
+  {
+   "raw_sha256": "186ca89ee05f37996ff44e13e014545486b4349e83f2464446f63db24a4333cf",
+   "canonical_url": "https://www.nitt.edu/home/academics/admission_procedure/",
+   "media_type": "text/html",
+   "byte_size": 65536,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 172,
+   "fetched_at": "2026-12-05T09:20:16.884030Z",
+   "tags": [
+    "html",
+    "admissions",
+    "procedure"
+   ],
+   "rationale": "Admission procedure page"
+  },
+  {
+   "raw_sha256": "3c4fa55670c8bf0efb6d8abd6c62992adf53e81ec523fefcc8cc895cdf6eeb1c",
+   "canonical_url": "https://www.nitt.edu/home/academics/scholarship_section/",
+   "media_type": "text/html",
+   "byte_size": 92034,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 689,
+   "fetched_at": "2026-12-05T09:49:44.344481Z",
+   "tags": [
+    "html",
+    "scholarships",
+    "procedure",
+    "html_table"
+   ],
+   "rationale": "Scholarship section page with tables"
+  },
+  {
+   "raw_sha256": "af1d20d233a28db112b00ade29f1a0c4cbf6b7cc19be02085f2b24e0d97c0075",
+   "canonical_url": "https://www.nitt.edu/home/id/scholarship/",
+   "media_type": "text/html",
+   "byte_size": 101554,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 101,
+   "fetched_at": "2026-12-05T09:45:44.229955Z",
+   "tags": [
+    "html",
+    "scholarships"
+   ],
+   "rationale": "Institute scholarship (alumni) listing page"
+  },
+  {
+   "raw_sha256": "c3291411441ef06b7400aec7a3ecb844808dc7f0dc1bf8d106dcb72c9e69af3f",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/",
+   "media_type": "text/html",
+   "byte_size": 136253,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 57,
+   "fetched_at": "2026-12-05T09:19:52.629062Z",
+   "tags": [
+    "html",
+    "admissions"
+   ],
+   "rationale": "B.Tech admissions page"
+  },
+  {
+   "raw_sha256": "df33f633552b8466d94fa5f282d424841877cc8f9925c20f426b172df145d129",
+   "canonical_url": "https://www.nitt.edu/home/admissions/bscbed/",
+   "media_type": "text/html",
+   "byte_size": 105402,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 145,
+   "fetched_at": "2026-12-05T09:20:01.843620Z",
+   "tags": [
+    "html",
+    "admissions",
+    "html_table"
+   ],
+   "rationale": "B.Sc. B.Ed. admissions page with tables"
+  },
+  {
+   "raw_sha256": "d1d048b96b71afce6c5cc0d95bdc513c62fb4d144fd4cac93f1d3dfbc84b9bcf",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/",
+   "media_type": "text/html",
+   "byte_size": 146645,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 49,
+   "fetched_at": "2026-12-05T09:19:50.825941Z",
+   "tags": [
+    "html",
+    "regulations",
+    "navigation",
+    "html_table"
+   ],
+   "rationale": "Academic rules index: links to all regulation versions"
+  },
+  {
+   "raw_sha256": "c3ff8a41e65ea25cca570e50c5df9cdec92d744e2aa4f1669f35843fc7fe1d78",
+   "canonical_url": "https://www.nitt.edu/home/academics/calendar/",
+   "media_type": "text/html",
+   "byte_size": 113612,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 180,
+   "fetched_at": "2026-12-05T09:20:18.080084Z",
+   "tags": [
+    "html",
+    "calendar",
+    "navigation"
+   ],
+   "rationale": "Academic calendar listing page"
+  },
+  {
+   "raw_sha256": "90d4ff15e6133d72cab962f2bff5f592e55560e2adce48ab144320797f3d1e07",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/",
+   "media_type": "text/html",
+   "byte_size": 78079,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 53,
+   "fetched_at": "2026-12-05T09:19:51.866949Z",
+   "tags": [
+    "html",
+    "circulars",
+    "navigation"
+   ],
+   "rationale": "Academic notices listing page"
+  },
+  {
+   "raw_sha256": "344c2d6191136e0ffb751ea8d847102ef6f06696f70b19e48b1ef0efe391e4c0",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/MBA%202026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 295420,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 333,
+   "fetched_at": "2026-12-05T09:22:45.164535Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:mba_fee"
+   ],
+   "rationale": "MBA fee structure 2026 (latest of 4 yearly versions)",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "14edae8ed735133e30e727036b914e4f8748172fc2db1f30b771dd29f2479c58",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/MBA%202025.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 530794,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 535,
+   "fetched_at": "2026-12-05T09:25:06.156103Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:mba_fee"
+   ],
+   "rationale": "MBA fee structure 2025 (previous version)",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "742a4b670899ece28d9400f36a512820be13b5cc2d3c5f9c3852eaae3cb98df6",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/MBA%202024.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 552277,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 539,
+   "fetched_at": "2026-12-05T09:25:10.290207Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:mba_fee"
+   ],
+   "rationale": "MBA fee structure 2024",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "6dc78da6e6d51b8066c684f6a63a16718a8d6f417097f9a8283c8ab9f1241bac",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/MBA%202023.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 429411,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 543,
+   "fetched_at": "2026-12-05T09:25:14.816116Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:mba_fee"
+   ],
+   "rationale": "MBA fee structure 2023 (oldest in family)",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "e69d5f107fa8518f1ea28f430a28f9278d2113ca2610092ea159caf408c741f1",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 272102,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 308,
+   "fetched_at": "2026-12-05T09:22:15.227629Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:btech_fee"
+   ],
+   "rationale": "B.Tech fee structure 2026",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "0d7f97d11c69784d02c827ece04fe4391a7612771b66b563790f1332ff17bde5",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 409074,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 509,
+   "fetched_at": "2026-12-05T09:24:39.335028Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:btech_fee"
+   ],
+   "rationale": "B.Tech fee structure 2025",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "593f4c70e97b54b094110d67379d10449f7cbb333dad493b7aae93f7973b4760",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 226072,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 512,
+   "fetched_at": "2026-12-05T09:24:41.937795Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:btech_fee"
+   ],
+   "rationale": "B.Tech fee structure 2024",
+   "pdf_pages": 4,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "94d97a14b896275cac9406540acde4f5f05fdc8dd26b38e1c973574a57ce9864",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/M.Tech_M.Arch%20%202026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 323177,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 315,
+   "fetched_at": "2026-12-05T09:22:25.905251Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table"
+   ],
+   "rationale": "M.Tech/M.Arch fee structure 2026",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "1ee4f58763b31b324595028372feaeccb2130c05d0ffffb704f15780fa520efe",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 365492,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 574,
+   "fetched_at": "2026-12-05T09:25:46.258999Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:phd_fee"
+   ],
+   "rationale": "Ph.D. fee structure, 2021 admitted",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "cc72e2397df87129f939115734a9d13350c72d055137b5d25a7c48ae518f4ce7",
+   "canonical_url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202020%20Admitted%20scholars.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 327945,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 576,
+   "fetched_at": "2026-12-05T09:25:48.004408Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "version_family:phd_fee"
+   ],
+   "rationale": "Ph.D. fee structure, 2020 admitted",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "068949fb6c705ca7ddf224b9ddaa34c2fd2f1a8cf3c7c91d9f01d45af94999b4",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/previous/EVEN%20SEM%202020-2021%20Covid-19.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 676541,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 635,
+   "fetched_at": "2026-12-05T09:26:47.577447Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "multi_level_header",
+    "version_family:semester_fee"
+   ],
+   "rationale": "Even semester fees 2020-21 (Covid-19): 11 pages, 10 tables",
+   "pdf_pages": 11,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "2ea93e6f9bb0aa2419c4b3b4ae49460bc366664ad6a24b84fe715713973b0c6a",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/previous/ODD%20SEM%202019-20.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 526504,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 632,
+   "fetched_at": "2026-12-05T09:26:44.581649Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "multi_level_header",
+    "version_family:semester_fee"
+   ],
+   "rationale": "Odd semester fees 2019-20",
+   "pdf_pages": 6,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "6d3043cc2999f0fc21cdb6fe4600c9bb4fa1e3645ea2a078d9e3f795beb79775",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/previous/Odd%20sem%20fees-2010-11.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 214580,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 616,
+   "fetched_at": "2026-12-05T09:26:28.053622Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "historical",
+    "version_family:semester_fee"
+   ],
+   "rationale": "Odd semester fees 2010-11 (oldest fee notice)",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "f69ad00d08640cbd8f3d6d96c1720bd8bcd320d3fe0e582f674591269a1828c9",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Institute%20Fee%20Policy%20for%20AY%202026-27.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 84722,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 207,
+   "fetched_at": "2026-12-05T09:20:29.919279Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "circular"
+   ],
+   "rationale": "Institute fee policy AY 2026-27",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "b9aeecfd304860818014d91108109aafd6775837e206ff490c09834c91d2e6bb",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Institute_Fee_Circular_January_2027_Session.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 688327,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 208,
+   "fetched_at": "2026-12-05T09:20:31.863883Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "circular",
+    "table",
+    "version_family:fee_circular"
+   ],
+   "rationale": "Institute fee circular, January 2027 session",
+   "pdf_pages": 10,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "02ce0829098a9c9430fb0551e85289b384d62c5a4ebbd4f4fffdcb0e4a41aaec",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/Institute%20Fee%20Circular_July%20Session_2026-2027.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 695271,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 211,
+   "fetched_at": "2026-12-05T09:20:34.704405Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "circular",
+    "table",
+    "version_family:fee_circular"
+   ],
+   "rationale": "Institute fee circular, July 2026 session (previous session)",
+   "pdf_pages": 10,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "25c67d3fce434105469b009b05e2c79b04848153c937b4a9756843c609daf1b1",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Refund%20Policy_2024-25.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 189192,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 643,
+   "fetched_at": "2026-12-05T09:26:55.093216Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "table",
+    "footnotes"
+   ],
+   "rationale": "Refund policy 2024-25: 14 tables with conditions",
+   "pdf_pages": 6,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "a4b5418564a3852a9693f0148b326becd19f257f1bd62215d986c35fd0376fbd",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/Notice_Income_based_Tuition_Fee_Remission_2026_Admitted_B.Tech._B.Arch..pdf",
+   "media_type": "application/pdf",
+   "byte_size": 248984,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 210,
+   "fetched_at": "2026-12-05T09:20:33.238707Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "circular",
+    "eligibility"
+   ],
+   "rationale": "Income-based tuition fee remission notice 2026",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "5eac0b41f6633e9190efee5595314dbb282a302641abc5ed7ba62b0e7aa41db3",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/Hostel_Fees_For_Evensem_2026-27.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 169514,
+   "category": "fees",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 421,
+   "fetched_at": "2026-12-05T09:23:54.475853Z",
+   "tags": [
+    "pdf",
+    "hostel",
+    "fees",
+    "table",
+    "version_family:hostel_fee"
+   ],
+   "rationale": "Hostel fees, even semester 2026-27",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "ab7548f78c0e8d9c6a720e83f43d8f91b5dc8486fd0ec8cd086ca60a6bd2bca4",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/UG_II_Sem_Hostel_Fees_Payment_Circular_June2022.PDF",
+   "media_type": "application/pdf",
+   "byte_size": 674415,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 836,
+   "fetched_at": "2026-12-05T09:30:15.612222Z",
+   "tags": [
+    "pdf",
+    "hostel",
+    "fees",
+    "version_family:hostel_fee"
+   ],
+   "rationale": "UG II semester hostel fee payment circular, June 2022",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "9802166378922fe058397e19aa79681a215329279fd560e64213d54514f976c5",
+   "canonical_url": "https://www.nitt.edu/home/Hostel-Odd-Sem-2016-v3.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 201049,
+   "category": "hostel",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1635,
+   "fetched_at": "2026-12-05T09:58:48.578587Z",
+   "tags": [
+    "pdf",
+    "hostel",
+    "fees",
+    "historical",
+    "version_family:hostel_fee"
+   ],
+   "rationale": "Hostel odd semester 2016 v3",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "8c268ced9e04abaaa56d51ec3d2c44ebf5cb2acaf1f752f3b4a980fbdc5ead52",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/BTech_Regulations_2019.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 816232,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 243,
+   "fetched_at": "2026-12-05T09:21:13.953381Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "long",
+    "version_family:btech_regulations"
+   ],
+   "rationale": "B.Tech regulations 2019",
+   "pdf_pages": 12,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "7af731436ca46685ae296e82bea16677f264150d561a5b5cfc7e447a924d8a04",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/BTech_Regulations_2017.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 856883,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 235,
+   "fetched_at": "2026-12-05T09:21:05.862282Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "long",
+    "version_family:btech_regulations"
+   ],
+   "rationale": "B.Tech regulations 2017",
+   "pdf_pages": 20,
+   "pdf_low_text_pages": 1
+  },
+  {
+   "raw_sha256": "b3f8fa4b3726ad35aa70dc73f545f77be67303013b34295b99d856136cbb2053",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/BTech_Regulations_2014.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 535592,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 226,
+   "fetched_at": "2026-12-05T09:20:56.881712Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "long",
+    "version_family:btech_regulations"
+   ],
+   "rationale": "B.Tech regulations 2014",
+   "pdf_pages": 17,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "eb49d5e99cd95ddb4f4f84433b2466a9ce6c9c4ef6914f74b0b51e28e3572712",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/PG-Regulations-2018-Updated-March-2019-v3.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 832523,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 240,
+   "fetched_at": "2026-12-05T09:21:10.866875Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "long",
+    "version_family:pg_regulations"
+   ],
+   "rationale": "PG regulations 2018 (updated March 2019, v3)",
+   "pdf_pages": 30,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "755be3858426e7cbc6c7994eb2e75be02d72ebd546600bbd0c3192845b853f20",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/PG-Regulations-2017-Updated-March-2019-v2.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 832169,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 236,
+   "fetched_at": "2026-12-05T09:21:06.872415Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "long",
+    "version_family:pg_regulations"
+   ],
+   "rationale": "PG regulations 2017 (updated March 2019, v2)",
+   "pdf_pages": 30,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "c19184501ae7a25b90e96d009531f5bf29f79c0954537f5ef2ce81fac71e78e6",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/MS-regulations-2018-onwards.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 287541,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 241,
+   "fetched_at": "2026-12-05T09:21:11.895015Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "version_family:ms_regulations"
+   ],
+   "rationale": "MS regulations 2018 onwards",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "a79b7947223dbfb2421016aba7b1e8115e49c8ff0d927637244496f6c36b95bf",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/MS-regulations-2017-onwards.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 287347,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 237,
+   "fetched_at": "2026-12-05T09:21:07.707242Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "version_family:ms_regulations"
+   ],
+   "rationale": "MS regulations 2017 onwards",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "8479633f0661010552fce81691976cf864379a485eaffd6df2e869b605aa3752",
+   "canonical_url": "https://www.nitt.edu/home/academics/rules/BArch-2013-14.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 10772674,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 224,
+   "fetched_at": "2026-12-05T09:20:55.172065Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "scanned",
+    "long"
+   ],
+   "rationale": "B.Arch regulations 2013-14: 22 scanned pages",
+   "pdf_pages": 22,
+   "pdf_low_text_pages": 22
+  },
+  {
+   "raw_sha256": "c036de70e16a96b50f1f80ac3c07eca27e8237d67d7f88513df17a49fcb1fad5",
+   "canonical_url": "https://www.nitt.edu/home/academics/anti_ragging/UGC%20Regulation%20on%20Curbing%20the%20Menace%20of%20Ragging%20in%20Higher%20Educational%20Institutions,%202009..pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1693142,
+   "category": "regulations",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1682,
+   "fetched_at": "2026-12-05T09:59:16.584604Z",
+   "tags": [
+    "pdf",
+    "regulations",
+    "scanned",
+    "long"
+   ],
+   "rationale": "UGC anti-ragging regulation: 54 scanned pages (OCR cost)",
+   "pdf_pages": 54,
+   "pdf_low_text_pages": 54
+  },
+  {
+   "raw_sha256": "586edac6a96cf5d86fcbaaff65441b1581d4c7bca4155f641fc57e0a49d405c9",
+   "canonical_url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 18844145,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1174,
+   "fetched_at": "2026-12-05T09:54:16.141307Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "long",
+    "table",
+    "version_family:institute_calendar"
+   ],
+   "rationale": "Institute calendar 2026-27: 145 pages, 27 near-empty pages",
+   "pdf_pages": 145,
+   "pdf_low_text_pages": 27
+  },
+  {
+   "raw_sha256": "1de82f4308970f59557293907f2036f56800e0d0448d898a641172778128ad0f",
+   "canonical_url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 5228739,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1228,
+   "fetched_at": "2026-12-05T09:54:41.499444Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "long",
+    "table",
+    "version_family:institute_calendar"
+   ],
+   "rationale": "Institute calendar 2025-26 (previous version)",
+   "pdf_pages": 125,
+   "pdf_low_text_pages": 19
+  },
+  {
+   "raw_sha256": "3b7360febf2263296132406c8aecb73a613e9b43631b2387bd642f56de3dfabf",
+   "canonical_url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._%20(I)_and_B.Arch._(I)_July_2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 121474,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 496,
+   "fetched_at": "2026-12-05T09:24:25.717988Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "table",
+    "version_family:btech_academic_calendar"
+   ],
+   "rationale": "Academic calendar B.Tech/B.Arch I, July 2026",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "d3b7e123485de227b490e5ca571239f180e0ba249e0b466db653b7b14d35a2a4",
+   "canonical_url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._(II,_IV,_VI_and_VIII)_and_B.Arch._(II,_IV,_VI_and_X)_January_2027_Session.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 132825,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 492,
+   "fetched_at": "2026-12-05T09:24:21.706181Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "table",
+    "version_family:btech_academic_calendar"
+   ],
+   "rationale": "Academic calendar B.Tech II/IV/VI/VIII, January 2027 session",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "779af36844b28bb2e65f4b61a7f5c84cf53ad67cca77b503726e6ceee9f258cd",
+   "canonical_url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_M.Tech.,_M.Arch.,_M.Sc.,_MA_and_MCA_(I)_July_Session_2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 131589,
+   "category": "calendar",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 500,
+   "fetched_at": "2026-12-05T09:24:29.717840Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "table"
+   ],
+   "rationale": "Academic calendar PG (I), July 2026",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "1e817083739df15eaff477037643e5c982e902209281a83cd110bf4aaeae64dc",
+   "canonical_url": "https://www.nitt.edu/home/Holidays-2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1787256,
+   "category": "other",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1604,
+   "fetched_at": "2026-12-05T09:58:20.213175Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "scanned",
+    "version_family:holidays"
+   ],
+   "rationale": "Holiday list 2026 (scanned)",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 3
+  },
+  {
+   "raw_sha256": "441e3b6557e712dc33842f401fa7cbc6b2b96711fb83f13912ef4ade00363068",
+   "canonical_url": "https://www.nitt.edu/home/Holidays-2027.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1030661,
+   "category": "other",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1254,
+   "fetched_at": "2026-12-05T09:54:48.053888Z",
+   "tags": [
+    "pdf",
+    "calendar",
+    "scanned",
+    "version_family:holidays"
+   ],
+   "rationale": "Holiday list 2027 (scanned)",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 3
+  },
+  {
+   "raw_sha256": "406cb6c28c3e5c8cca147a4af907b48f3bd8131206e1775490f2a83d91ec9a4f",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/TIME_TABLE_%20July_2026_Session_B.Tech._(I_Semester).pdf",
+   "media_type": "application/pdf",
+   "byte_size": 446087,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 266,
+   "fetched_at": "2026-12-05T09:21:32.682865Z",
+   "tags": [
+    "pdf",
+    "examinations",
+    "table"
+   ],
+   "rationale": "B.Tech I semester timetable, July 2026: 16 pages of tables",
+   "pdf_pages": 16,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "ba5193fcb8b91448006fe25ca755fb94b9f2842c9d8195e320d4b87b27b31682",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Final_Assessment_Hall_Allotment_B.Tech._July_2026_Session.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 154796,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 263,
+   "fetched_at": "2026-12-05T09:21:29.178689Z",
+   "tags": [
+    "pdf",
+    "examinations",
+    "table"
+   ],
+   "rationale": "Final assessment hall allotment, B.Tech July 2026",
+   "pdf_pages": 6,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "be7dc454539c0d5c36404663b16485270012b305fdfe8f82cb326e41a0334cdd",
+   "canonical_url": "https://www.nitt.edu/home/academics/ug_section/Registration%20Form_Supplementary%20Examination.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 106446,
+   "category": "examinations",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 373,
+   "fetched_at": "2026-12-05T09:47:11.356895Z",
+   "tags": [
+    "pdf",
+    "examinations",
+    "form"
+   ],
+   "rationale": "Supplementary examination registration form",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "a23f0e0393e5c87d10455beaad401f6fbcbcb1f41b8fd621330b31adefb2ee8f",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Student_Course_Registration_and_Deregistration_in_MIS_Schedule_January_2027_Session.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 186385,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 261,
+   "fetched_at": "2026-12-05T09:21:26.986680Z",
+   "tags": [
+    "pdf",
+    "circulars",
+    "procedure",
+    "table"
+   ],
+   "rationale": "Course registration/deregistration schedule, January 2027",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "f670d45946d6a6e4063fe38d85a5b715836f415667d767d94c306e07a8e013b6",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/Admission_Notice_SII-2026-27_Online.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 184014,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 282,
+   "fetched_at": "2026-12-05T09:21:49.039377Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "table"
+   ],
+   "rationale": "Admission notice SII 2026-27",
+   "pdf_pages": 6,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "ec46e20d87445360d26f6c3cb2b16412bdf35ccf8ed5555c10563f1a5b8f6cee",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/Important_instructions_to_candidates_(through_JoSAA,_DASA,_CSAB-Special,_ICCR,_SII)_2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 116502,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 290,
+   "fetched_at": "2026-12-05T09:21:55.922698Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "procedure"
+   ],
+   "rationale": "Important instructions to candidates (JoSAA, DASA, CSAB, ICCR, SII)",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "4dfb7ab01f944e840642d47e05a23590131dc424eb08ce505252c37057b7fa4b",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+   "media_type": "application/pdf",
+   "byte_size": 187742,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 291,
+   "fetched_at": "2026-12-05T09:21:57.142548Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "table",
+    "version_family:josaa_ranks"
+   ],
+   "rationale": "JoSAA/CSAB 2025 opening and closing ranks",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "59119b7ea47265e33197daba2a8ff2097866fb020636c1428ab41212358f06d9",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 242113,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 296,
+   "fetched_at": "2026-12-05T09:22:03.124702Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "table",
+    "version_family:josaa_ranks"
+   ],
+   "rationale": "JoSAA opening and closing ranks 2022",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "820ee1daf0a07c7089517c601e913f6e6e8d56c2eb798aba7f3fbb5e3eb0c49a",
+   "canonical_url": "https://www.nitt.edu/home/admissions/ma/MA_Admissions_2026_Round_1_Provisionally_Selected_and_Waitlisted_Candidates.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 165926,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 336,
+   "fetched_at": "2026-12-05T09:22:48.211761Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "table"
+   ],
+   "rationale": "MA admissions 2026 round 1 selection list",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "2b5b2807772b05396b38d9e723bd824f9e7e85e49c4e26358a1656772fc9ef49",
+   "canonical_url": "https://www.nitt.edu/home/admissions/btech/Medical_Examination_Report_UG_Admissions_2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 77735,
+   "category": "admissions",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 288,
+   "fetched_at": "2026-12-05T09:21:55.102485Z",
+   "tags": [
+    "pdf",
+    "admissions",
+    "form"
+   ],
+   "rationale": "Medical examination report form, UG admissions 2026",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "5a67f9ba601adbebed79405287b5b92bbe77dd33bdf5d5f3677d8a9afdaf7deb",
+   "canonical_url": "https://www.nitt.edu/home/righttoinfoact/RECAL-Scholarship-2021.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 204021,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 922,
+   "fetched_at": "2026-12-05T09:52:01.177546Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "table",
+    "version_family:recal_scholarship"
+   ],
+   "rationale": "RECAL scholarship 2021: 24 tables in 5 pages",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "e8c67bfa1f9563ed2b1a7833e32e270609e8335ddfb99cdba94f80f5f854aa06",
+   "canonical_url": "https://www.nitt.edu/home/righttoinfoact/RECAL-Scholarship-2022.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 527947,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 873,
+   "fetched_at": "2026-12-05T09:51:28.856123Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "table",
+    "version_family:recal_scholarship"
+   ],
+   "rationale": "RECAL scholarship 2022",
+   "pdf_pages": 10,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "9ea612368c1453d26b759c399e170585bd3b1a0d82aa6e4ace673b0fd634dcf3",
+   "canonical_url": "https://www.nitt.edu/home/academics/scholarships/RECT78-ALUMNI-SCHOLARSHIPS-DEC2023-v2.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 157249,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 752,
+   "fetched_at": "2026-12-05T09:50:23.778863Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "eligibility"
+   ],
+   "rationale": "RECT-78 alumni scholarships notice, Dec 2023",
+   "pdf_pages": 3,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "761d9a0929d1231217b2ca11e6bcc34230ee5ddc528f2bd3148281fe179e2fec",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/01.%20NSP%202026-27%20Scholarship%20circular.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 5174195,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 273,
+   "fetched_at": "2026-12-05T09:21:40.348780Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "circular",
+    "scanned"
+   ],
+   "rationale": "NSP 2026-27 scholarship circular (scanned)",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 2
+  },
+  {
+   "raw_sha256": "856457a66ccfe14d394149bfaaacdfa54f9d059dd17bd778b53b383840532116",
+   "canonical_url": "https://www.nitt.edu/home/id/scholarship/Declaration_results_RECT-1978_RECT-1978_EWS_Scholarship_2026-27.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 727976,
+   "category": "scholarships",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 299,
+   "fetched_at": "2026-12-05T09:46:42.742476Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "scanned"
+   ],
+   "rationale": "EWS scholarship 2026-27 results (scanned)",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 2
+  },
+  {
+   "raw_sha256": "a693b0060306f7b063d52603a513698fad4b322578160218e0dca049dc402b26",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Award%20of%20EIL%20Scholarship%20to%20SC%20and%20ST%20Students_UG_Batch%202024.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 2586951,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 277,
+   "fetched_at": "2026-12-05T09:21:44.348435Z",
+   "tags": [
+    "pdf",
+    "scholarships",
+    "scanned"
+   ],
+   "rationale": "EIL scholarship for SC/ST students, 2024 batch: 7 scanned pages",
+   "pdf_pages": 7,
+   "pdf_low_text_pages": 7
+  },
+  {
+   "raw_sha256": "9195094eb4367fc6d5aeaf440fe04e5758970ebdcb716e36c777f3078db61db4",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/ccs/Internal-Telephone-Directory-March-2026-v2.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 643810,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 980,
+   "fetched_at": "2026-12-05T09:52:35.158061Z",
+   "tags": [
+    "pdf",
+    "office",
+    "contacts",
+    "table",
+    "long"
+   ],
+   "rationale": "Internal telephone directory, March 2026: 25 pages, 21 tables",
+   "pdf_pages": 25,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "7bacdfe2b0e45023ab2a8353b05c104446e4a0def846fcc0e2ca00c08369d9c1",
+   "canonical_url": "https://www.nitt.edu/home/administration/bog/bog-members.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 700602,
+   "category": "administration",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1386,
+   "fetched_at": "2026-12-05T09:55:47.124405Z",
+   "tags": [
+    "pdf",
+    "office",
+    "scanned"
+   ],
+   "rationale": "Board of Governors members (scanned)",
+   "pdf_pages": 2,
+   "pdf_low_text_pages": 2
+  },
+  {
+   "raw_sha256": "e76f5522d76395d51af696c1a3a383ebb753ff0bd6148926734513dccca919d6",
+   "canonical_url": "https://www.nitt.edu/home/academics/transcript_section/Procedure%20to%20obtain%20Transcript.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 202557,
+   "category": "forms",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 576,
+   "fetched_at": "2026-12-05T09:48:26.823938Z",
+   "tags": [
+    "pdf",
+    "procedure",
+    "table"
+   ],
+   "rationale": "Procedure to obtain transcript",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "a9cc67fd0efb9f63b5bf8bc7be833d4c15ff33d3c0217af6bcf6f74ee773c979",
+   "canonical_url": "https://www.nitt.edu/home/academics/ms_and_phd_section/Procedure%20for%20Thesis%20Online%20Evaluation%20System.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 164497,
+   "category": "forms",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 510,
+   "fetched_at": "2026-12-05T09:47:48.257593Z",
+   "tags": [
+    "pdf",
+    "procedure"
+   ],
+   "rationale": "Procedure for thesis online evaluation",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "06723b5ed3d3c60995314ad59441c1f47b06128860d001d236de3a5aa79b58a9",
+   "canonical_url": "https://www.nitt.edu/home/students/studentcode/Social%20Media%20Guidelines%20for%20Students-2026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1357057,
+   "category": "students",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1491,
+   "fetched_at": "2026-12-05T09:56:55.355353Z",
+   "tags": [
+    "pdf",
+    "students",
+    "regulations"
+   ],
+   "rationale": "Social media guidelines for students 2026",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 1
+  },
+  {
+   "raw_sha256": "3d34dc60ac9e240cab14e64713b418306712f9f25b2b2f506ba66cf887b4cba7",
+   "canonical_url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/Hostel_Accommodation_Application_Form_2026_Aug_Update.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 180459,
+   "category": "hostel",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 424,
+   "fetched_at": "2026-12-05T09:23:57.569775Z",
+   "tags": [
+    "pdf",
+    "hostel",
+    "form",
+    "procedure"
+   ],
+   "rationale": "Hostel accommodation application form, Aug 2026 update",
+   "pdf_pages": 10,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "e1d90b4275232605308da343d7f6ccd2d37b41fe52875ff375270ed0234d5386",
+   "canonical_url": "https://www.nitt.edu/home/academics/fees_section/Refund-Circular-2023-2024.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 306629,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 591,
+   "fetched_at": "2026-12-05T09:26:03.129141Z",
+   "tags": [
+    "pdf",
+    "fees",
+    "circular",
+    "scanned"
+   ],
+   "rationale": "Refund circular 2023-24 (scanned)",
+   "pdf_pages": 5,
+   "pdf_low_text_pages": 5
+  },
+  {
+   "raw_sha256": "c1f54262cc3234c85016a746dcd7691c1e77de6c7d155be868ca1ec0823c0503",
+   "canonical_url": "https://www.nitt.edu/home/academics/notices/Nodues%20Circular%20_%20Convocation%202026.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 122537,
+   "category": "circulars",
+   "source_run": "pilot-2026-12-05-r1",
+   "source_record_id": 258,
+   "fetched_at": "2026-12-05T09:21:23.822773Z",
+   "tags": [
+    "pdf",
+    "circulars",
+    "procedure"
+   ],
+   "rationale": "No-dues circular, convocation 2026",
+   "pdf_pages": 1,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "9fc65d61a7b8da60904b8dea26e90aeb3f6c3b2fd7a85781cb954d4740b9f9ac",
+   "canonical_url": "https://www.nitt.edu/home/academics/curriculum/Directed-Study-courses-Ph.D.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1050847,
+   "category": "academics",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1595,
+   "fetched_at": "2026-12-05T09:58:13.570015Z",
+   "tags": [
+    "pdf",
+    "academics",
+    "table"
+   ],
+   "rationale": "Directed study courses (Ph.D.): 17 pages",
+   "pdf_pages": 17,
+   "pdf_low_text_pages": 0
+  },
+  {
+   "raw_sha256": "9e0e9dcb8be582e79ab618c5f2f1bc52370d6d3605c30f921b0311d209fe4956",
+   "canonical_url": "https://www.nitt.edu/home/academics/curriculum/Flexible-Curricula-B.Tech-2019-Onwards-v2.pdf",
+   "media_type": "application/pdf",
+   "byte_size": 1692406,
+   "category": "academics",
+   "source_run": "pilot-2026-12-05-r2",
+   "source_record_id": 1492,
+   "fetched_at": "2026-12-05T09:56:56.421544Z",
+   "tags": [
+    "pdf",
+    "academics",
+    "long",
+    "table"
+   ],
+   "rationale": "Flexible curricula B.Tech 2019 onwards: 80 pages",
+   "pdf_pages": 80,
+   "pdf_low_text_pages": 1
+  }
+ ]
+}

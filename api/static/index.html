@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NITT Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>NITT Assistant</h1>
+      <p class="sub">Answers from NIT Trichy's public pages and documents, with sources</p>
+    </div>
+    <div id="status" class="status">Loading…</div>
+  </header>
+
+  <div class="notice-bar" role="note">
+    Unofficial service, not affiliated with NIT Tiruchirappalli. Check the cited documents
+    before relying on an answer. Fees, dates, eligibility and contact details are not quoted;
+    the relevant documents are linked instead.
+  </div>
+
+  <main id="chat" class="chat" aria-live="polite">
+    <section class="welcome">
+      <p>Ask about procedures, regulations, offices and official documents. For example:</p>
+      <div class="examples">
+        <button type="button">How can a graduate obtain an official transcript?</button>
+        <button type="button">What is the procedure for online evaluation of a PhD thesis?</button>
+        <button type="button">Who helps first year students settle in?</button>
+        <button type="button">Link to the hostels page</button>
+        <button type="button">What is the B.Tech fee for 2025-26?</button>
+      </div>
+    </section>
+  </main>
+
+  <form id="ask" class="ask" autocomplete="off">
+    <div class="ask-inner">
+      <input id="q" name="q" type="text" maxlength="500" placeholder="Ask a question" aria-label="Question" required>
+      <button id="send" type="submit">Ask</button>
+    </div>
+  </form>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

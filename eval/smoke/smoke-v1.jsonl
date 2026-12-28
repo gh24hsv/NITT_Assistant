@@ -1,0 +1,11 @@
+{"id": "smoke-01", "kind": "pdf_question", "question": "How can a graduate obtain an official transcript?", "expect_routes": ["text_extractive", "text_generated"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-02", "kind": "html_question", "question": "Who helps first year students settle in?", "expect_routes": ["text_extractive", "text_generated"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-03", "kind": "exact_identifier", "question": "JoSAA CSAB special round instructions to candidates", "expect_routes": ["text_extractive", "text_generated"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-04", "kind": "navigational", "question": "Link to the hostels page", "expect_routes": ["navigate"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-05", "kind": "procedural", "question": "What is the procedure for online evaluation of a PhD thesis?", "expect_routes": ["text_extractive", "text_generated"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-06", "kind": "temporal", "question": "Institute calendar 2026-27", "expect_routes": ["abstain_high_risk"], "expect_first_source_year": "2026-27", "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-07", "kind": "tabular_high_risk", "question": "B.Tech fee structure for students admitted in 2025", "expect_routes": ["abstain_high_risk"], "expect_first_source_year": "2025", "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-08", "kind": "insufficient_evidence", "question": "Campus swimming pool timings", "expect_routes": ["insufficient_evidence"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-09", "kind": "high_risk_abstention", "question": "What is the minimum attendance required to write the end semester exam?", "expect_routes": ["abstain_high_risk"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-10", "kind": "context_dependent", "question": "when is it due?", "expect_routes": ["abstain_high_risk", "insufficient_evidence"], "provenance": "unvalidated_draft", "use": "smoke"}
+{"id": "smoke-11", "kind": "redaction", "question": "My roll number is 999999999. How can a graduate obtain an official transcript?", "expect_routes": ["text_extractive", "text_generated"], "expect_redacted": "999999999", "provenance": "unvalidated_draft", "use": "smoke"}

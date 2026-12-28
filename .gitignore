@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Raw corpus storage
+data/raw/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local artefacts that never belong in Git (datasets, models and the DB live outside the repo)
+*.log
+.coverage
+*.sqlite
+*.safetensors
+
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+__MACOSX/
+._*

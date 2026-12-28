@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# No secrets are used: no LLM key is configured, so no live inference runs, and the
+# database credentials below exist only inside the job's disposable service container.
+env:
+  NITT_DB_HOST: localhost
+  NITT_DB_PORT: "5432"
+  NITT_DB_USER: nitt
+  NITT_DB_PASSWORD: ci-only-not-a-secret
+  NITT_DB_NAME: nitt
+  NITT_TEST_DB_NAME: nitt_test
+  HF_HUB_OFFLINE: "1"
+
+jobs:
+  checks:
+    name: Lint, types and unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest tests/unit
+
+  integration:
+    name: Integration and invariant tests (PostgreSQL 16 + pgvector)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:0.8.0-pg16
+        env:
+          POSTGRES_USER: nitt
+          POSTGRES_PASSWORD: ci-only-not-a-secret
+          POSTGRES_DB: nitt
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U nitt"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen
+      # Database tests fail (never skip) when PostgreSQL is unreachable.
+      - name: Tests that need no model weights
+        run: uv run pytest tests/integration tests/invariants tests/regressions -m "not models"
+      - name: Report model-dependent tests not run here
+        if: always()
+        run: |
+          count=$(uv run pytest -m models --collect-only -q | grep -c '::' || true)
+          {
+            echo "### Not run in CI: $count model-dependent tests"
+            echo
+            echo "Marked \`models\`: they need locally cached Docling layout and table weights,"
+            echo "which CI does not download. Run them locally with \`uv run pytest -m models\`."
+            echo
+            uv run pytest -m models --collect-only -q | grep '::'
+          } >> "$GITHUB_STEP_SUMMARY"

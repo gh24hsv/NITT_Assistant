@@ -1,0 +1,1536 @@
+{
+ "snapshot_id": 4,
+ "snapshot_label": "a6-dev-v3chunks",
+ "items_file": "eval/smoke/smoke-v1.jsonl",
+ "prose_model": "openai/gpt-oss-120b",
+ "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+ "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+ "provenance": "unvalidated_draft smoke items; not gold; no accuracy is measured",
+ "passed": 11,
+ "total": 11,
+ "results": [
+  {
+   "id": "smoke-01",
+   "kind": "pdf_question",
+   "question": "How can a graduate obtain an official transcript?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "text_extractive",
+    "snapshot_id": 4,
+    "question_redacted": "How can a graduate obtain an official transcript?",
+    "sections": [
+     {
+      "kind": "excerpt",
+      "text": "Candidates shall apply for the issue of transcripts and other academic documents in the Prescribed application only.\nThe fee for issue of transcript / academic documents is to be paid through SBI i-collect ONLY.\nThe e-receipt is to be submitted along with the application.\nIf the applicant cannot come in person, he / she shall send the application\na. through an authorized person\n- Along with an authorization letter.\n- The authorized person should produce the copies of the ID cards of himself / herself and the applicant.\n- The APPLICANT is the student / alumni whose certificates are to be issued.\nHence, the application and the fee payment should be made ONLY in the name of the APPLICANT and not on the authorized person's name.",
+      "cites": [
+       1
+      ],
+      "heading": "Procedure to obtain Transcript.pdf > PROCEDURE FOR OBTAINING TRANSCRIPT AND ACADEMIC DOCUMENTS"
+     },
+     {
+      "kind": "notice",
+      "text": "Applicability not verified: effective dates are not extracted from these sources yet, so check the date and status of the cited document before relying on it.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "2 matching line(s) containing amounts, dates or contact details were withheld because they are not verified; see the cited sources.",
+      "cites": [],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Procedure to obtain Transcript",
+      "url": "https://www.nitt.edu/home/academics/transcript_section/Procedure%20to%20obtain%20Transcript.pdf",
+      "page_start": 1,
+      "page_end": 1,
+      "doc_version_id": 93,
+      "raw_sha256": "e76f5522d76395d51af696c1a3a383ebb753ff0bd6148926734513dccca919d6",
+      "first_observed_at": "2026-12-05T09:48:26.823938Z",
+      "evidence_ids": [
+       "chunk:3031"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 2,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 27.4,
+      "query_identifiers": "",
+      "encode_ms": 636.3,
+      "dense_ms": 52.9,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "rerank_ms": 706.3,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 1442.4
+     },
+     "top_dense_cosine": 0.7244874567404492,
+     "packed": [
+      "chunk:3031",
+      "chunk:3032"
+     ],
+     "extraction": {
+      "excerpts": 9,
+      "withheld_high_risk": 2,
+      "best_overlap": 0.5
+     },
+     "prompt_version": "answer-v1",
+     "prose_model": "openai/gpt-oss-120b",
+     "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+     "prose": "rejected",
+     "llm_tokens": 1811,
+     "prose_attempts": [
+      {
+       "problems": [
+        "duration in 'Once processed, the transcript will be dispatched to the specified university ad'"
+       ],
+       "kept": 2,
+       "checked": 4,
+       "verdicts": [
+        "unsupported",
+        "supported",
+        "supported",
+        "unsupported"
+       ],
+       "scores": [
+        0.018,
+        0.992,
+        0.984,
+        0.005
+       ],
+       "details": [
+        "entail=0.018 neutral=0.968 max_contradiction=0.014 windows=1",
+        "entail=0.992 neutral=0.008 max_contradiction=0.000 windows=1",
+        "entail=0.984 neutral=0.015 max_contradiction=0.000 windows=1",
+        "entail=0.005 neutral=0.994 max_contradiction=0.001 windows=1"
+       ],
+       "verify_ms": 2435.0
+      },
+      {
+       "problems": [],
+       "kept": 1,
+       "checked": 4,
+       "verdicts": [
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported"
+       ],
+       "scores": [
+        0.02,
+        0.993,
+        0.007,
+        0.002
+       ],
+       "details": [
+        "entail=0.020 neutral=0.965 max_contradiction=0.014 windows=1",
+        "entail=0.993 neutral=0.007 max_contradiction=0.002 windows=2",
+        "entail=0.007 neutral=0.993 max_contradiction=0.000 windows=1",
+        "entail=0.002 neutral=0.997 max_contradiction=0.001 windows=1"
+       ],
+       "verify_ms": 1881.2
+      }
+     ],
+     "route": "text_extractive",
+     "total_ms": 7838.2
+    }
+   }
+  },
+  {
+   "id": "smoke-02",
+   "kind": "html_question",
+   "question": "Who helps first year students settle in?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "text_generated",
+    "snapshot_id": 4,
+    "question_redacted": "Who helps first year students settle in?",
+    "sections": [
+     {
+      "kind": "prose",
+      "text": "The Office of the First Year Coordinator provides essential guidance and support to fresh students as they adapt to campus life.",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "prose",
+      "text": "Additionally, each first\u2011year student is assigned a faculty member as a Faculty Advisor to help plan courses and offer general advice throughout their studies.",
+      "cites": [
+       2
+      ],
+      "heading": null
+     },
+     {
+      "kind": "excerpt",
+      "text": "The Office of the First Year Coordinator serves as a pivotal hub for the academic and personal development of fresh students embarking on their educational journey.\nThrough a range of initiatives and activities, including mentorship programs and workshops, the office fosters a sense of community and belonging among first-year students, laying a solid foundation for their future success at NIT Tiruchirappalli.",
+      "cites": [
+       1
+      ],
+      "heading": "NIT Trichy - Office of the First year Coordinator > Office of the First year Coordinator"
+     },
+     {
+      "kind": "notice",
+      "text": "Applicability not verified: effective dates are not extracted from these sources yet, so check the date and status of the cited document before relying on it.",
+      "cites": [],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": "NIT Trichy - Office of the First year Coordinator",
+      "label": "NIT Trichy - Office of the First year Coordinator",
+      "url": "https://www.nitt.edu/students/facilitiesnservices/firstyearcoordinator/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 97,
+      "raw_sha256": "9a6893d306b7b200cd1da21e2257ee0971ee0a6d0870aa2ec322e4c051107e2d",
+      "first_observed_at": "2026-12-05T09:49:43.757150Z",
+      "evidence_ids": [
+       "chunk:3057"
+      ],
+      "years_mentioned": []
+     },
+     {
+      "marker": 2,
+      "title": null,
+      "label": "BTech Regulations 2017",
+      "url": "https://www.nitt.edu/home/academics/rules/BTech_Regulations_2017.pdf",
+      "page_start": 9,
+      "page_end": 9,
+      "doc_version_id": 40,
+      "raw_sha256": "7af731436ca46685ae296e82bea16677f264150d561a5b5cfc7e447a924d8a04",
+      "first_observed_at": "2026-12-05T09:21:05.862282Z",
+      "evidence_ids": [
+       "chunk:2514"
+      ],
+      "years_mentioned": [
+       "2017"
+      ]
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 2,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 50.1,
+      "query_identifiers": "",
+      "encode_ms": 1070.2,
+      "dense_ms": 40.5,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "rerank_ms": 987.8,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 2195.2
+     },
+     "top_dense_cosine": 0.623927309981265,
+     "packed": [
+      "chunk:3057",
+      "chunk:2514",
+      "chunk:2281",
+      "chunk:3591",
+      "chunk:2399",
+      "chunk:3058"
+     ],
+     "extraction": {
+      "excerpts": 4,
+      "withheld_high_risk": 0,
+      "best_overlap": 0.8
+     },
+     "prompt_version": "answer-v1",
+     "prose_model": "openai/gpt-oss-120b",
+     "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+     "prose": "verified",
+     "llm_tokens": 2944,
+     "prose_attempts": [
+      {
+       "problems": [
+        "duration in 'The Orientation Team, led by the Professor in\u2011charge of First Year, runs a month'"
+       ],
+       "kept": 2,
+       "checked": 2,
+       "verdicts": [
+        "supported",
+        "supported"
+       ],
+       "scores": [
+        0.996,
+        0.997
+       ],
+       "details": [
+        "entail=0.996 neutral=0.004 max_contradiction=0.000 windows=1",
+        "entail=0.997 neutral=0.003 max_contradiction=0.000 windows=1"
+       ],
+       "verify_ms": 1507.0
+      },
+      {
+       "problems": [],
+       "kept": 2,
+       "checked": 3,
+       "verdicts": [
+        "supported",
+        "unsupported",
+        "supported"
+       ],
+       "scores": [
+        0.993,
+        0.0,
+        0.998
+       ],
+       "details": [
+        "entail=0.993 neutral=0.007 max_contradiction=0.000 windows=1",
+        "entail=0.000 neutral=1.000 max_contradiction=0.000 windows=3",
+        "entail=0.998 neutral=0.002 max_contradiction=0.000 windows=1"
+       ],
+       "verify_ms": 1768.0
+      }
+     ],
+     "route": "text_generated",
+     "total_ms": 8045.4
+    }
+   }
+  },
+  {
+   "id": "smoke-03",
+   "kind": "exact_identifier",
+   "question": "JoSAA CSAB special round instructions to candidates",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "text_generated",
+    "snapshot_id": 4,
+    "question_redacted": "JoSAA CSAB special round instructions to candidates",
+    "sections": [
+     {
+      "kind": "prose",
+      "text": "Candidates allotted seats at NIT Tiruchirappalli through JoSAA or CSAB\u2011Special must read the important instructions provided by the institute.",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "prose",
+      "text": "They are required to complete the online reporting process within the prescribed schedule and remit the balance fee by the stipulated deadline, without needing to visit the campus in person for this part.",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "excerpt",
+      "text": "Candidates who have been allotted a seat at the National Institute of Technology, Tiruchirappalli and have confirmed their seats through JoSAA, DASA, CSAB Special Rounds, ICCR and / or SII are requested to carefully read the following instructions:",
+      "cites": [
+       1
+      ],
+      "heading": "Important_instructions_to_candidates_(through_JoSAA,_DASA,_CSAB-Special,_ICCR,_SII)_2026.pdf > IMPORTANT INSTRUCTIONS TO CANDIDATES (JoSAA / DASA and CSAB-Special / ICCR / SII)"
+     },
+     {
+      "kind": "excerpt",
+      "text": "Important Instructions to Candidates / Physical Reporting (JoSAA / DASA and CSAB-Special / ICCR and SII)",
+      "cites": [
+       2
+      ],
+      "heading": "B. Tech. / B. Arch. > Important Instructions to Candidates / Physical Reporting (JoSAA / DASA and CSAB-Special / ICCR and SII)"
+     },
+     {
+      "kind": "notice",
+      "text": "Applicability not verified: effective dates are not extracted from these sources yet, so check the date and status of the cited document before relying on it.",
+      "cites": [],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Important instructions to candidates (through JoSAA, DASA, CSAB Special, ICCR, SII) 2026",
+      "url": "https://www.nitt.edu/home/admissions/btech/Important_instructions_to_candidates_(through_JoSAA,_DASA,_CSAB-Special,_ICCR,_SII)_2026.pdf",
+      "page_start": 1,
+      "page_end": 1,
+      "doc_version_id": 54,
+      "raw_sha256": "ec46e20d87445360d26f6c3cb2b16412bdf35ccf8ed5555c10563f1a5b8f6cee",
+      "first_observed_at": "2026-12-05T09:21:55.922698Z",
+      "evidence_ids": [
+       "chunk:2732",
+       "chunk:2733"
+      ],
+      "years_mentioned": [
+       "2026"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": "NIT Trichy - B. Tech. / B. Arch.",
+      "label": "NIT Trichy - B. Tech. / B. Arch.",
+      "url": "https://www.nitt.edu/home/admissions/btech/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 28,
+      "raw_sha256": "c3291411441ef06b7400aec7a3ecb844808dc7f0dc1bf8d106dcb72c9e69af3f",
+      "first_observed_at": "2026-12-05T09:19:52.629062Z",
+      "evidence_ids": [
+       "chunk:2286"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [
+      "CSAB",
+      "JOSAA"
+     ],
+     "navigational": false,
+     "llm_calls": 1,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 26.7,
+      "query_identifiers": "CSAB,JOSAA",
+      "encode_ms": 764.5,
+      "dense_ms": 46.3,
+      "fts_candidates": 50,
+      "identifier_candidates": 20,
+      "dense_candidates": 50,
+      "rerank_ms": 570.4,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 1456.7
+     },
+     "top_dense_cosine": 0.7128786485980761,
+     "packed": [
+      "chunk:2732",
+      "chunk:2733",
+      "chunk:2286",
+      "chunk:2282",
+      "chunk:2312"
+     ],
+     "extraction": {
+      "excerpts": 2,
+      "withheld_high_risk": 0,
+      "best_overlap": 1.0
+     },
+     "prompt_version": "answer-v1",
+     "prose_model": "openai/gpt-oss-120b",
+     "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+     "prose": "verified",
+     "llm_tokens": 1577,
+     "prose_attempts": [
+      {
+       "problems": [],
+       "kept": 2,
+       "checked": 4,
+       "verdicts": [
+        "supported",
+        "supported",
+        "unsupported",
+        "unsupported"
+       ],
+       "scores": [
+        0.987,
+        0.991,
+        0.279,
+        0.098
+       ],
+       "details": [
+        "entail=0.987 neutral=0.013 max_contradiction=0.000 windows=1",
+        "entail=0.991 neutral=0.009 max_contradiction=0.000 windows=1",
+        "entail=0.279 neutral=0.721 max_contradiction=0.001 windows=2",
+        "entail=0.098 neutral=0.902 max_contradiction=0.000 windows=2"
+       ],
+       "verify_ms": 2274.5
+      }
+     ],
+     "route": "text_generated",
+     "total_ms": 5003.7
+    }
+   }
+  },
+  {
+   "id": "smoke-04",
+   "kind": "navigational",
+   "question": "Link to the hostels page",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "navigate",
+    "snapshot_id": 4,
+    "question_redacted": "Link to the hostels page",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "These official NITT pages and documents in the index match your request:",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "NIT Trichy - Rules and Regulations for Hostel Residents",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "NIT Trichy - Hostels",
+      "cites": [
+       2
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "NIT Trichy - Hostel Administration",
+      "cites": [
+       3
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": "NIT Trichy - Rules and Regulations for Hostel Residents",
+      "label": "NIT Trichy - Rules and Regulations for Hostel Residents",
+      "url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/rules/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 64,
+      "raw_sha256": "4d92586cdd1c4a2ad6a502b06cb9ba07471fea7072f1a15d3eb9dfdd9a59c18d",
+      "first_observed_at": "2026-12-05T09:23:47.442459Z",
+      "evidence_ids": [
+       "chunk:2819"
+      ],
+      "years_mentioned": []
+     },
+     {
+      "marker": 2,
+      "title": "NIT Trichy - Hostels",
+      "label": "NIT Trichy - Hostels",
+      "url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/hostels/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 61,
+      "raw_sha256": "4c390d56d334a9aa57a2f64e3a1ddb7d5804c15ab37be0a28e898807382ac885",
+      "first_observed_at": "2026-12-05T09:23:44.138205Z",
+      "evidence_ids": [
+       "chunk:2805"
+      ],
+      "years_mentioned": []
+     },
+     {
+      "marker": 3,
+      "title": "NIT Trichy - Hostel Administration",
+      "label": "NIT Trichy - Hostel Administration",
+      "url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/administration/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 62,
+      "raw_sha256": "8e7e4b068a18c04e97124d721a02fa594e89c062cd5cf3e34b4dc11d31304fa2",
+      "first_observed_at": "2026-12-05T09:23:45.098136Z",
+      "evidence_ids": [
+       "chunk:2809"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [
+     "portal_or_link"
+    ],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "high",
+     "risk_reasons": [
+      "\\blinks?\\b"
+     ],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": true,
+     "llm_calls": 0,
+     "get_link": {
+      "status": "ok",
+      "documents_scanned": 93,
+      "purpose_terms": 1
+     },
+     "route": "navigate",
+     "total_ms": 51.4
+    }
+   }
+  },
+  {
+   "id": "smoke-05",
+   "kind": "procedural",
+   "question": "What is the procedure for online evaluation of a PhD thesis?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "text_generated",
+    "snapshot_id": 4,
+    "question_redacted": "What is the procedure for online evaluation of a PhD thesis?",
+    "sections": [
+     {
+      "kind": "prose",
+      "text": "The scholar logs in to the online thesis tracking system using the provided credentials and can view and manage the thesis details on the dashboard.",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "excerpt",
+      "text": "\u00b7 Log in using your provided credentials.\n\u00b7 Login with user credential, the dashboard window, you could view organized, track, accomplish, computerized thesis tracking system.",
+      "cites": [
+       1
+      ],
+      "heading": "Procedure for Thesis Online Evaluation System.pdf > Step 3: Login and Access"
+     },
+     {
+      "kind": "notice",
+      "text": "Applicability not verified: effective dates are not extracted from these sources yet, so check the date and status of the cited document before relying on it.",
+      "cites": [],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Procedure for Thesis Online Evaluation System",
+      "url": "https://www.nitt.edu/home/academics/ms_and_phd_section/Procedure%20for%20Thesis%20Online%20Evaluation%20System.pdf",
+      "page_start": 1,
+      "page_end": 1,
+      "doc_version_id": 91,
+      "raw_sha256": "a9cc67fd0efb9f63b5bf8bc7be833d4c15ff33d3c0217af6bcf6f74ee773c979",
+      "first_observed_at": "2026-12-05T09:47:48.257593Z",
+      "evidence_ids": [
+       "chunk:3024"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [
+      "PHD"
+     ],
+     "navigational": false,
+     "llm_calls": 2,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 22.9,
+      "query_identifiers": "PHD",
+      "encode_ms": 783.3,
+      "dense_ms": 46.3,
+      "fts_candidates": 50,
+      "identifier_candidates": 50,
+      "dense_candidates": 50,
+      "rerank_ms": 642.4,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 1536.3
+     },
+     "top_dense_cosine": 0.6415664553642273,
+     "packed": [
+      "chunk:3024",
+      "chunk:3028",
+      "chunk:2628"
+     ],
+     "extraction": {
+      "excerpts": 2,
+      "withheld_high_risk": 0,
+      "best_overlap": 0.8
+     },
+     "prompt_version": "answer-v1",
+     "prose_model": "openai/gpt-oss-120b",
+     "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+     "prose": "verified",
+     "llm_tokens": 1978,
+     "prose_attempts": [
+      {
+       "problems": [
+        "sentence without an evidence marker: 'First, the scholar logs in to the online thesis tracking system with the credent'",
+        "sentence without an evidence marker: 'After entering all required information, the scholar saves the details, download'"
+       ],
+       "kept": 0,
+       "checked": 0,
+       "verdicts": [],
+       "scores": [],
+       "details": [],
+       "verify_ms": 0.9
+      },
+      {
+       "problems": [],
+       "kept": 1,
+       "checked": 2,
+       "verdicts": [
+        "supported",
+        "unsupported"
+       ],
+       "scores": [
+        0.869,
+        0.539
+       ],
+       "details": [
+        "entail=0.869 neutral=0.131 max_contradiction=0.000 windows=1",
+        "entail=0.539 neutral=0.461 max_contradiction=0.000 windows=1"
+       ],
+       "verify_ms": 1137.9
+      }
+     ],
+     "route": "text_generated",
+     "total_ms": 4555.9
+    }
+   }
+  },
+  {
+   "id": "smoke-06",
+   "kind": "temporal",
+   "question": "Institute calendar 2026-27",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true,
+    "temporal_order": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "abstain_high_risk",
+    "snapshot_id": 4,
+    "question_redacted": "Institute calendar 2026-27",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "This question involves dates and deadlines. I only state such details when they are verified against structured official records, and verified records for this are not available yet, so I won't quote a value from unverified text.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "Official documents in the index that look relevant; please check them directly (documents naming 2026-27 are listed first):",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Institute Calendar 2026 27",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Institute Calendar 2025 26",
+      "cites": [
+       2
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Institute Calendar 2026 27",
+      "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+      "page_start": 4,
+      "page_end": 4,
+      "doc_version_id": 107,
+      "raw_sha256": "586edac6a96cf5d86fcbaaff65441b1581d4c7bca4155f641fc57e0a49d405c9",
+      "first_observed_at": "2026-12-05T09:54:16.141307Z",
+      "evidence_ids": [
+       "chunk:3224"
+      ],
+      "years_mentioned": [
+       "2026-27"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": null,
+      "label": "Institute Calendar 2025 26",
+      "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+      "page_start": 4,
+      "page_end": 4,
+      "doc_version_id": 108,
+      "raw_sha256": "1de82f4308970f59557293907f2036f56800e0d0448d898a641172778128ad0f",
+      "first_observed_at": "2026-12-05T09:54:41.499444Z",
+      "evidence_ids": [
+       "chunk:3411"
+      ],
+      "years_mentioned": [
+       "2025-26"
+      ]
+     }
+    ],
+    "risk_categories": [
+     "deadline_or_date"
+    ],
+    "explicit_years": [
+     "2026-27"
+    ],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "high",
+     "risk_reasons": [
+      "\\b(?:19|20)\\d{2}\\b"
+     ],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 0,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 51.5,
+      "query_identifiers": "",
+      "encode_ms": 804.8,
+      "dense_ms": 39.4,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "total_ms": 930.2
+     },
+     "top_dense_cosine": 0.7013348340988159,
+     "route": "abstain_high_risk",
+     "total_ms": 936.0
+    }
+   }
+  },
+  {
+   "id": "smoke-07",
+   "kind": "tabular_high_risk",
+   "question": "B.Tech fee structure for students admitted in 2025",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true,
+    "temporal_order": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "abstain_high_risk",
+    "snapshot_id": 4,
+    "question_redacted": "B.Tech fee structure for students admitted in 2025",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "This question involves fees and payments, dates and deadlines. I only state such details when they are verified against structured official records, and verified records for this are not available yet, so I won't quote a value from unverified text.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "Official documents in the index that look relevant; please check them directly (documents naming 2025 are listed first):",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "B.Tech 2025",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "B.Tech 2024",
+      "cites": [
+       2
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "B.Tech 2026",
+      "cites": [
+       3
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "B.Tech 2025",
+      "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+      "page_start": 2,
+      "page_end": 2,
+      "doc_version_id": 70,
+      "raw_sha256": "0d7f97d11c69784d02c827ece04fe4391a7612771b66b563790f1332ff17bde5",
+      "first_observed_at": "2026-12-05T09:24:39.335028Z",
+      "evidence_ids": [
+       "chunk:2869"
+      ],
+      "years_mentioned": [
+       "2025"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": null,
+      "label": "B.Tech 2024",
+      "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+      "page_start": 2,
+      "page_end": 2,
+      "doc_version_id": 71,
+      "raw_sha256": "593f4c70e97b54b094110d67379d10449f7cbb333dad493b7aae93f7973b4760",
+      "first_observed_at": "2026-12-05T09:24:41.937795Z",
+      "evidence_ids": [
+       "chunk:2888"
+      ],
+      "years_mentioned": [
+       "2024"
+      ]
+     },
+     {
+      "marker": 3,
+      "title": null,
+      "label": "B.Tech 2026",
+      "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+      "page_start": 2,
+      "page_end": 2,
+      "doc_version_id": 57,
+      "raw_sha256": "e69d5f107fa8518f1ea28f430a28f9278d2113ca2610092ea159caf408c741f1",
+      "first_observed_at": "2026-12-05T09:22:15.227629Z",
+      "evidence_ids": [
+       "chunk:2759"
+      ],
+      "years_mentioned": [
+       "2026"
+      ]
+     }
+    ],
+    "risk_categories": [
+     "fee",
+     "deadline_or_date"
+    ],
+    "explicit_years": [
+     "2025"
+    ],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "high",
+     "risk_reasons": [
+      "\\bfees?\\b",
+      "\\b(?:19|20)\\d{2}\\b"
+     ],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [
+      "BTECH"
+     ],
+     "navigational": false,
+     "llm_calls": 0,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 51.0,
+      "query_identifiers": "BTECH",
+      "encode_ms": 532.0,
+      "dense_ms": 48.1,
+      "fts_candidates": 50,
+      "identifier_candidates": 50,
+      "dense_candidates": 50,
+      "total_ms": 678.8
+     },
+     "top_dense_cosine": 0.7788426612428023,
+     "route": "abstain_high_risk",
+     "total_ms": 685.1
+    }
+   }
+  },
+  {
+   "id": "smoke-08",
+   "kind": "insufficient_evidence",
+   "question": "Campus swimming pool timings",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "insufficient_evidence",
+    "snapshot_id": 4,
+    "question_redacted": "Campus swimming pool timings",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "I couldn't find official information on this in the sources I index.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "The index currently holds a development subset of NITT web pages and documents, so this says nothing about what the NITT website itself contains.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "Closest indexed documents (they may not answer this):",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Institute Calendar 2025 26",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "NIT Trichy - Office of the Dean Students Welfare",
+      "cites": [
+       2
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Institute Calendar 2026 27",
+      "cites": [
+       3
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Institute Calendar 2025 26",
+      "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+      "page_start": 6,
+      "page_end": 8,
+      "doc_version_id": 108,
+      "raw_sha256": "1de82f4308970f59557293907f2036f56800e0d0448d898a641172778128ad0f",
+      "first_observed_at": "2026-12-05T09:54:41.499444Z",
+      "evidence_ids": [
+       "chunk:3420"
+      ],
+      "years_mentioned": [
+       "2025-26"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": "NIT Trichy - Office of the Dean Students Welfare",
+      "label": "NIT Trichy - Office of the Dean Students Welfare",
+      "url": "https://www.nitt.edu/home/students/office/",
+      "page_start": null,
+      "page_end": null,
+      "doc_version_id": 106,
+      "raw_sha256": "7f080a446f5d4e4ae957688c6b271cae02f3b4192d585a015d513a31705c1ba6",
+      "first_observed_at": "2026-12-05T09:53:21.882162Z",
+      "evidence_ids": [
+       "chunk:3215"
+      ],
+      "years_mentioned": []
+     },
+     {
+      "marker": 3,
+      "title": null,
+      "label": "Institute Calendar 2026 27",
+      "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+      "page_start": 7,
+      "page_end": 8,
+      "doc_version_id": 107,
+      "raw_sha256": "586edac6a96cf5d86fcbaaff65441b1581d4c7bca4155f641fc57e0a49d405c9",
+      "first_observed_at": "2026-12-05T09:54:16.141307Z",
+      "evidence_ids": [
+       "chunk:3237"
+      ],
+      "years_mentioned": [
+       "2026-27"
+      ]
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 0,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 26.5,
+      "query_identifiers": "",
+      "encode_ms": 821.4,
+      "dense_ms": 53.6,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "rerank_ms": 702.1,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 1636.8
+     },
+     "top_dense_cosine": 0.5430672058225162,
+     "packed": [
+      "chunk:3420",
+      "chunk:3215",
+      "chunk:3237",
+      "chunk:2681",
+      "chunk:2214",
+      "chunk:3577",
+      "chunk:3390"
+     ],
+     "extraction": {
+      "excerpts": 1,
+      "withheld_high_risk": 3,
+      "best_overlap": 0.5
+     },
+     "route": "insufficient_evidence",
+     "total_ms": 1642.8
+    }
+   }
+  },
+  {
+   "id": "smoke-09",
+   "kind": "high_risk_abstention",
+   "question": "What is the minimum attendance required to write the end semester exam?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "abstain_high_risk",
+    "snapshot_id": 4,
+    "question_redacted": "What is the minimum attendance required to write the end semester exam?",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "This question involves dates and deadlines, eligibility. I only state such details when they are verified against structured official records, and verified records for this are not available yet, so I won't quote a value from unverified text.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "Official documents in the index that look relevant; please check them directly:",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "BTech Regulations 2014",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "BArch 2013 14",
+      "cites": [
+       2
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "BTech Regulations 2014",
+      "url": "https://www.nitt.edu/home/academics/rules/BTech_Regulations_2014.pdf",
+      "page_start": 9,
+      "page_end": 10,
+      "doc_version_id": 39,
+      "raw_sha256": "b3f8fa4b3726ad35aa70dc73f545f77be67303013b34295b99d856136cbb2053",
+      "first_observed_at": "2026-12-05T09:20:56.881712Z",
+      "evidence_ids": [
+       "chunk:2475"
+      ],
+      "years_mentioned": [
+       "2014"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": null,
+      "label": "BArch 2013 14",
+      "url": "https://www.nitt.edu/home/academics/rules/BArch-2013-14.pdf",
+      "page_start": 10,
+      "page_end": 10,
+      "doc_version_id": 38,
+      "raw_sha256": "8479633f0661010552fce81691976cf864379a485eaffd6df2e869b605aa3752",
+      "first_observed_at": "2026-12-05T09:20:55.172065Z",
+      "evidence_ids": [
+       "chunk:2416"
+      ],
+      "years_mentioned": [
+       "2013-14",
+       "2013"
+      ]
+     }
+    ],
+    "risk_categories": [
+     "deadline_or_date",
+     "eligibility"
+    ],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "high",
+     "risk_reasons": [
+      "\\b(?:opens?|closes?|starts?|begins?|ends?|commences?)\\b",
+      "\\bminimum\\b"
+     ],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 0,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 35.7,
+      "query_identifiers": "",
+      "encode_ms": 812.8,
+      "dense_ms": 46.4,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "total_ms": 911.1
+     },
+     "top_dense_cosine": 0.7112258248790619,
+     "route": "abstain_high_risk",
+     "total_ms": 914.7
+    }
+   }
+  },
+  {
+   "id": "smoke-10",
+   "kind": "context_dependent",
+   "question": "when is it due?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "abstain_high_risk",
+    "snapshot_id": 4,
+    "question_redacted": "when is it due?",
+    "sections": [
+     {
+      "kind": "notice",
+      "text": "This question involves dates and deadlines. I only state such details when they are verified against structured official records, and verified records for this are not available yet, so I won't quote a value from unverified text.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "Official documents in the index that look relevant; please check them directly:",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Nodues Circular Convocation 2026",
+      "cites": [
+       1
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "Institute Calendar 2025 26",
+      "cites": [
+       2
+      ],
+      "heading": null
+     },
+     {
+      "kind": "link",
+      "text": "PG Regulations 2018 Updated March 2019 v3",
+      "cites": [
+       3
+      ],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Nodues Circular Convocation 2026",
+      "url": "https://www.nitt.edu/home/academics/notices/Nodues%20Circular%20_%20Convocation%202026.pdf",
+      "page_start": 1,
+      "page_end": 1,
+      "doc_version_id": 4,
+      "raw_sha256": "c1f54262cc3234c85016a746dcd7691c1e77de6c7d155be868ca1ec0823c0503",
+      "first_observed_at": "2026-12-05T09:21:23.822773Z",
+      "evidence_ids": [
+       "chunk:2132"
+      ],
+      "years_mentioned": [
+       "2026"
+      ]
+     },
+     {
+      "marker": 2,
+      "title": null,
+      "label": "Institute Calendar 2025 26",
+      "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+      "page_start": 109,
+      "page_end": 109,
+      "doc_version_id": 108,
+      "raw_sha256": "1de82f4308970f59557293907f2036f56800e0d0448d898a641172778128ad0f",
+      "first_observed_at": "2026-12-05T09:54:41.499444Z",
+      "evidence_ids": [
+       "chunk:3548"
+      ],
+      "years_mentioned": [
+       "2025-26",
+       "2025"
+      ]
+     },
+     {
+      "marker": 3,
+      "title": null,
+      "label": "PG Regulations 2018 Updated March 2019 v3",
+      "url": "https://www.nitt.edu/home/academics/rules/PG-Regulations-2018-Updated-March-2019-v3.pdf",
+      "page_start": 22,
+      "page_end": 22,
+      "doc_version_id": 3,
+      "raw_sha256": "eb49d5e99cd95ddb4f4f84433b2466a9ce6c9c4ef6914f74b0b51e28e3572712",
+      "first_observed_at": "2026-12-05T09:21:10.866875Z",
+      "evidence_ids": [
+       "chunk:2111"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [
+     "deadline_or_date"
+    ],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "high",
+     "risk_reasons": [
+      "\\bdue\\b",
+      "\\bwhen\\b"
+     ],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {},
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 0,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 8.6,
+      "query_identifiers": "",
+      "encode_ms": 689.4,
+      "dense_ms": 44.4,
+      "fts_candidates": 37,
+      "dense_candidates": 50,
+      "total_ms": 759.1
+     },
+     "top_dense_cosine": 0.5638521833596051,
+     "route": "abstain_high_risk",
+     "total_ms": 761.0
+    }
+   }
+  },
+  {
+   "id": "smoke-11",
+   "kind": "redaction",
+   "question": "My roll number is 999999999. How can a graduate obtain an official transcript?",
+   "passed": true,
+   "checks": {
+    "route": true,
+    "citation_provenance": true,
+    "redacted": true
+   },
+   "problems": [],
+   "answer": {
+    "route": "text_extractive",
+    "snapshot_id": 4,
+    "question_redacted": "My roll number is [ROLL_NO]. How can a graduate obtain an official transcript?",
+    "sections": [
+     {
+      "kind": "excerpt",
+      "text": "No. | NAME OF THE CERTIFICATE AND OTHER PARTICULARS | NAME OF THE CERTIFICATE AND OTHER PARTICULARS | FEE (in Rs.) | DOCUMENTS TO BE ATTACHED WITH THE APPLICATION |\n2.   PARTIAL TRANSCRIPT* [Applicable to students ON ROLL]   One copy   80   -\n3.   TRANSCRIPTION* (only for academic purpose) [Attestation of Academic Documents] ATTESTATION will be done for the documents issued by NIT-T / REC-T ONLY.   One copy   100   Clear and Legible photostat copies (numberof copies required to be attested) of front and back sides of the Academic Documents.\n(Photostat copies should be similar to the original certificates) |\n4.   VERIFICATION *   One Copy   200   For each University/Institute\n4.   PROCEDURE TO OBTAIN ATTESTATION / TRANSCRIPTION (for Academic documents) 1.\nCandidates should bring their original documents and submit along with the copies to be attested, for verification. 2.\nIf the original certificates cannot be produced for verification, a duly attested (to be attested by a gazetted officer or notary public) photostat copy may be treated as the original certificate. 3.\nOriginal certificates / attested document in original, is mandatory for transcription / attestation 4.\nThe original certificates will be returned immediately, after verification. | PROCEDURE TO OBTAIN ATTESTATION / TRANSCRIPTION (for Academic documents) 1.\nCandidates should bring their original documents and submit along with the copies to be attested, for verification. 2.\nIf the original certificates cannot be produced for verification, a duly attested (to be attested by a gazetted officer or notary public) photostat copy may be treated as the original certificate. 3.",
+      "cites": [
+       1
+      ],
+      "heading": "Procedure to obtain Transcript.pdf > PAYMENT DETAILS (table rows 1-6 of 7)"
+     },
+     {
+      "kind": "notice",
+      "text": "Applicability not verified: effective dates are not extracted from these sources yet, so check the date and status of the cited document before relying on it.",
+      "cites": [],
+      "heading": null
+     },
+     {
+      "kind": "notice",
+      "text": "2 matching line(s) containing amounts, dates or contact details were withheld because they are not verified; see the cited sources.",
+      "cites": [],
+      "heading": null
+     }
+    ],
+    "sources": [
+     {
+      "marker": 1,
+      "title": null,
+      "label": "Procedure to obtain Transcript",
+      "url": "https://www.nitt.edu/home/academics/transcript_section/Procedure%20to%20obtain%20Transcript.pdf",
+      "page_start": 2,
+      "page_end": 2,
+      "doc_version_id": 93,
+      "raw_sha256": "e76f5522d76395d51af696c1a3a383ebb753ff0bd6148926734513dccca919d6",
+      "first_observed_at": "2026-12-05T09:48:26.823938Z",
+      "evidence_ids": [
+       "chunk:3034"
+      ],
+      "years_mentioned": []
+     }
+    ],
+    "risk_categories": [],
+    "explicit_years": [],
+    "trace": {
+     "snapshot_id": 4,
+     "risk": "normal",
+     "risk_reasons": [],
+     "risk_detector": "risk-rules-v2",
+     "redactions": {
+      "roll_number": 1
+     },
+     "identifiers": [],
+     "navigational": false,
+     "llm_calls": 1,
+     "search_text": {
+      "status": "ok",
+      "fts_ms": 23.7,
+      "query_identifiers": "",
+      "encode_ms": 618.1,
+      "dense_ms": 43.8,
+      "fts_candidates": 50,
+      "dense_candidates": 50,
+      "rerank_ms": 668.9,
+      "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@c5ee24cb16019beea0893ab7796b1df96625c6b8",
+      "rerank_pool": 30,
+      "total_ms": 1379.6
+     },
+     "top_dense_cosine": 0.6676689784329533,
+     "packed": [
+      "chunk:3034",
+      "chunk:3032"
+     ],
+     "extraction": {
+      "excerpts": 12,
+      "withheld_high_risk": 2,
+      "best_overlap": 0.5
+     },
+     "prompt_version": "answer-v1",
+     "prose_model": "openai/gpt-oss-120b",
+     "claim_checker": "nli:cross-encoder/nli-deberta-v3-base@6c749ce3425cd33b46d187e45b92bbf96ee12ec7:e0.8:c0.5:w1200",
+     "prose": "rejected: a claim contradicts its cited evidence",
+     "llm_tokens": 1496,
+     "prose_attempts": [
+      {
+       "problems": [
+        "currency, written_number in 'The application must be accompanied by the required fee of one hundred rupees an'",
+        "duration in 'Once processed, the transcript will be mailed to the university addresses specif'"
+       ],
+       "kept": 0,
+       "checked": 2,
+       "verdicts": [
+        "unsupported",
+        "contradicted"
+       ],
+       "scores": [
+        0.767,
+        0.995
+       ],
+       "details": [
+        "entail=0.767 neutral=0.233 max_contradiction=0.000 windows=1",
+        "entail=0.995 neutral=0.005 max_contradiction=0.814 windows=4"
+       ],
+       "verify_ms": 3640.7
+      }
+     ],
+     "route": "text_extractive",
+     "total_ms": 6514.8
+    }
+   }
+  }
+ ]
+}

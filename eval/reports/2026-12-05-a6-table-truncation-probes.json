@@ -1,0 +1,2149 @@
+{
+ "provenance": "aI-generated synthetic probes from table rows the v2 embedder truncated; not gold; not human-verified; development set only",
+ "method": "query = text of one lost table row; found@k = a top-k chunk contains every token of that row; snapshots a6-dev-v1 (id 3, nitt-chunk-v2) and a6-dev-v3chunks (id 4, nitt-chunk-v3), same parse revisions and embedding config",
+ "scripts": "scratch tail_loss.py, tail_probe.py (summarised in docs/experiments/2026-12-05-a6-processing.md section 5)",
+ "truncation": {
+  "chunks_over_limit": 53,
+  "table_rows_in_those_chunks": 1268,
+  "table_rows_never_embedded": 390,
+  "chunks": [
+   {
+    "chunk_id": 273,
+    "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._%20(I)_and_B.Arch._(I)_July_2026.pdf",
+    "tokens": 1677,
+    "rows_total": 27,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " MON                                                                   | FINAL ASSESSMENT (LABORATORY) (72)                                       | 14 THU                                                                   |                                                                          |"
+    ],
+    "probe_rows": [
+     "26 WED MILAD-UN-NABI * 26 SAT FESTEMBER 26 MON (38) 26 THU 2 nd ASSESSMENT (60) 26 SAT  26 TUE",
+     "21 FRI  21 MON (16) 21 WED (35) 21 SAT  21 MON (77) 21 THU"
+    ]
+   },
+   {
+    "chunk_id": 403,
+    "url": "https://www.nitt.edu/home/academics/rules/",
+    "tokens": 1807,
+    "rows_total": 14,
+    "rows_lost": 5,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     ") | [2016   (Updated March 2019)](/home/academics/rules/PG-Regulations-2016-Updated-March-2019-v2.pdf) | [Up to December 2016](/home/academics/rules/MS.pdf)                   | [July 2015 to January 2017](/home/academics/rules/PhD-regulations-May2016.pdf)      |"
+    ],
+    "probe_rows": [
+     "[2019   (Amendments)](/home/academics/rules/Amendments_to_PhD-regulations-2019_V2.pdf)",
+     "[2018](/home/academics/rules/BTech_Regulations_2018.pdf) [2016 onwards](/home/academics/rules/BArch-Regulations2016.pdf) [2018   (Updated March 2019)](/home/academics/rules/PG-Regulations-2018-Updated-March-2019-v3.pdf) [2018 onwards](/home/academics/rules/MS-regulations-2018-onwards.pdf) [July 2018](/home/academics/rules/PhD-regulations-July-2018.pdf)"
+    ]
+   },
+   {
+    "chunk_id": 1456,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1688,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 2,
+    "footnote_or_caption_in_chunk": true,
+    "lost_nontable_sample": [
+     "ESSMENT (66)                                                              | 14 SAT      |                                                         | 14 MON     |                                             |",
+     "*Cumulative working days"
+    ],
+    "probe_rows": [
+     "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED  25 FRI CHRISTMAS",
+     "20 MON REGISTRATION FOR SUPPLEMENTARY EXAMINATIONS (9) 20 THU 1 st ASSESSMENT (32) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI (92) 20 SUN"
+    ]
+   },
+   {
+    "chunk_id": 476,
+    "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/",
+    "tokens": 1368,
+    "rows_total": 12,
+    "rows_lost": 3,
+    "nontable_lines_lost": 26,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "Institute-Fee-Structure-for-2020-Batch_V4.pdf)        | -                                                                                                            |",
+     "B. Tech."
+    ],
+    "probe_rows": [
+     "- [2017](/home/academics/fee_details/ug_fee_structure/B.Arch-Institute-Fee-Structure-for-2017-Batch.pdf) -",
+     "[2018](/home/academics/fee_details/ug_fee_structure/B.Tech-Institute-Fee-Structure-for-2018-Batch.pdf) [2018](/home/academics/fee_details/ug_fee_structure/B.Arch-Institute-Fee-Structure-for-2018-Batch-v4.pdf) -"
+    ]
+   },
+   {
+    "chunk_id": 478,
+    "url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/",
+    "tokens": 1727,
+    "rows_total": 10,
+    "rows_lost": 3,
+    "nontable_lines_lost": 36,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "-for-2022-23-admission-v2.pdf) | [2022](/home/academics/fee_details/pg_fee_structure/M.Sc._M.A-Institute-fee-structure-for-2022-23-admission-v2.pdf) | [2022](/home/academics/fee_details/pg_fee_structure/MCA-Institute-fee-structure-for-2022-23-admission-v2.pdf) | [2022](/home/academics/fee_details/pg_fee_structure/MBA-Institute-fee-structure-for-2022-23-admission-v2.pdf) |",
+     "M. Tech. /"
+    ],
+    "probe_rows": [
+     "- - [2019](/home/academics/fee_details/pg_fee_structure/MCA-Fee-Structure-for-2019-Admitted-students.pdf) -",
+     "[2020](/home/academics/fee_details/pg_fee_structure/M.Tech_M.Arch-Fee-Structure-for-2020-Admitted-Students-v3.pdf) [2020](/home/academics/fee_details/pg_fee_structure/M.Sc_M.A-Fee-Structure-for-2020-Admitted-students-v3.pdf) [2020](/home/academics/fee_details/pg_fee_structure/MCA-Fee-Structure-for-2020-Admitted-students-v5.pdf) [2020](/home/academics/fee_details/pg_fee_structure/MBA-Fee-Structure-for-2020-Admitted-students-v3.pdf)"
+    ]
+   },
+   {
+    "chunk_id": 971,
+    "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_M.Tech.,_M.Arch.,_M.Sc.,_MA_and_MCA_(I)_July_Session_2026.pdf",
+    "tokens": 1761,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 2,
+    "footnote_or_caption_in_chunk": true,
+    "lost_nontable_sample": [
+     " DE- REGISTRATION ENDS (2)                             | 14 MON      | GANESH CHATURTHI                                     | 14 WED    | (40)                      | 14 SAT    | (61)                                              | 14 MON     | (81)                                                                   | 14 THU        |                                            |",
+     "*Cumulative working days"
+    ],
+    "probe_rows": [
+     "25 SAT 25 TUE LAST DATE FOR I CCM (9) 25 FRI FESTEMBER 25 SUN  25 WED CLOSURE OF ALL CLASS WORK (68) 25 FRI CHRISTMAS 25 MON",
+     "20 MON 20 THU (6) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI COMPENSATION ASSESSMENT (66) 20 SUN  20 WED"
+    ]
+   },
+   {
+    "chunk_id": 861,
+    "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+    "tokens": 2118,
+    "rows_total": 22,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " -                        | -                        | 118479               | 118479               | - -                      | 23212 -                  | 43324                     | -                             | -                             |"
+    ],
+    "probe_rows": [
+     "Female -only    - 27643  -   90187",
+     "-only 5201 7349 - - 10197 10197 - - 39185 39215 - - 66206 66206 - - 7682 13392 - -"
+    ]
+   },
+   {
+    "chunk_id": 862,
+    "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+    "tokens": 1818,
+    "rows_total": 21,
+    "rows_lost": 9,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 20879  | 28373       | 690145     | 690145 |    69385 |   119057 | -       | -       | 134758    | 170132   | -       | - 23395 | 30742       | 624466         | 624466   |"
+    ],
+    "probe_rows": [
+     "Architecture Female -only 45  105 - - - - - - 3276 3276 - - 2824 2824 - - 383 383 - -",
+     "Female -only 15899 20713  - - 21844 28320 - - 98114 110623 - - 202573 202573 - - 26585 32343 - -"
+    ]
+   },
+   {
+    "chunk_id": 864,
+    "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+    "tokens": 2234,
+    "rows_total": 21,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " -only                          |                       24659 |                29693 | -                | -                            | 37328                             | 37328                                                  | -                                                 | -                        |                        70009 |              73585 | -             | -                                       | 114312                                       | 114312             | -             | -                                    | -                                        | -                         | -                                      | -                                      | -                                      |"
+    ],
+    "probe_rows": [
+     "Female -only 14686 21310 - - 29116 29116 - - 82407 90555 - - 74059 74059 - - - - - - -",
+     "OS Gender -Neutral 1581 4039 45816 45816 4322 5064 - - 12625 15514 89927 89927 21242 31093 - - 4718 6680 69496 69496 69496"
+    ]
+   },
+   {
+    "chunk_id": 865,
+    "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+    "tokens": 1914,
+    "rows_total": 21,
+    "rows_lost": 11,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "Architecture  Female -only 110 174 - - - - - - 645 645 - - 1838 1838 - - 637 637 - -",
+     "Instrumentation and Control Engineering OS Gender -Neutral 10098 15601 229987 229987 15767 19143 - - 55831 84605 - - 57822 96417 - - 17151 23938 360084 360084"
+    ]
+   },
+   {
+    "chunk_id": 870,
+    "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+    "tokens": 1148,
+    "rows_total": 26,
+    "rows_lost": 3,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "TOTAL 1,25,550 62,500 92,950 62,500 95,950 62,500 99,300 62,500",
+     "Total One Time Fee 35300"
+    ]
+   },
+   {
+    "chunk_id": 874,
+    "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+    "tokens": 1178,
+    "rows_total": 26,
+    "rows_lost": 4,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " Interaction fee                                            | 1200                                                          |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |"
+    ],
+    "probe_rows": [
+     "TOTAL 63,050 -- 30,450 -- 33,450 -- 36,800 --",
+     "Total One Time Fee 35300"
+    ]
+   },
+   {
+    "chunk_id": 878,
+    "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+    "tokens": 1184,
+    "rows_total": 25,
+    "rows_lost": 4,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 35300 $2000 Rs.63,050 $2000 $2000 Rs.30,450 $2000 $2000 Rs.33,450 $2000 $2000 Rs.36,800 $2000",
+     "8 Library Deposit (Refundable) 2600"
+    ]
+   },
+   {
+    "chunk_id": 882,
+    "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+    "tokens": 1184,
+    "rows_total": 25,
+    "rows_lost": 4,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 35300 $ 4000 Rs.63,050 $ 4000 $ 4000 Rs.30,450 $ 4000 $ 4000 Rs.33,450 $ 4000 $ 4000 Rs.36,800 $ 4000",
+     "8 Library Deposit (Refundable) 2600"
+    ]
+   },
+   {
+    "chunk_id": 966,
+    "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._(II,_IV,_VI_and_VIII)_and_B.Arch._(II,_IV,_VI_and_X)_January_2027_Session.pdf",
+    "tokens": 2042,
+    "rows_total": 27,
+    "rows_lost": 13,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " (65)                                                  | 13 THU                                     | (86)                                           | 13 SUN  |          | 13 TUE         |                                         |"
+    ],
+    "probe_rows": [
+     "26 TUE REPUBLIC DAY 26 FRI 2 nd CCM (37) 26 FRI GOOD FRIDAY 26 MON DOWNLOAD FINAL ASSESSMENT (LABORATORY) (73) 26 WED  26 SAT  26 MON",
+     "20 WED PROJECT PRELIMINARY REVIEW (12) 20 SAT PRAGYAN 20 SAT  20 TUE (69) 20 THU BUDHA PURNIMA 20 SUN  20 TUE"
+    ]
+   },
+   {
+    "chunk_id": 975,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+    "tokens": 1035,
+    "rows_total": 27,
+    "rows_lost": 0,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 95,950       | 62,500       |"
+    ],
+    "probe_rows": []
+   },
+   {
+    "chunk_id": 979,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+    "tokens": 1176,
+    "rows_total": 26,
+    "rows_lost": 4,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "action fee                                            | 1200                                                          |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |"
+    ],
+    "probe_rows": [
+     "TOTAL 60,450 -- 27,750 -- 30,450 -- 33,450 --",
+     "Total One Time Fee 35300"
+    ]
+   },
+   {
+    "chunk_id": 983,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+    "tokens": 1183,
+    "rows_total": 25,
+    "rows_lost": 3,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 6                                                             | Alumni Global Interaction fee                                            | 1200                                                          |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |"
+    ],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 35300 $2000 Rs.60,450 $2000 $2000 Rs.27,750 $2000 $2000 Rs.30,450 $2000 $2000 Rs.33,450 $2000",
+     "8 Library Deposit (Refundable) 2600"
+    ]
+   },
+   {
+    "chunk_id": 987,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+    "tokens": 1183,
+    "rows_total": 25,
+    "rows_lost": 3,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 6                                                             | Alumni Global Interaction fee                                            | 1200                                                          |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |                                                               |"
+    ],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 35300 $ 4000 Rs.60,450 $ 4000 $ 4000 Rs.27,750 $ 4000 $ 4000 Rs.30,450 $ 4000 $ 4000 Rs.33,450 $ 4000",
+     "8 Library Deposit (Refundable) 2600"
+    ]
+   },
+   {
+    "chunk_id": 990,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+    "tokens": 1147,
+    "rows_total": 26,
+    "rows_lost": 3,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "TOTAL 1,17,500 62,500 87,650 62,500 90,250 62,500 92,950 62,500",
+     "Total One Time Fee 32150"
+    ]
+   },
+   {
+    "chunk_id": 994,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+    "tokens": 1172,
+    "rows_total": 26,
+    "rows_lost": 5,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "TOTAL 55,000 -- 25,150 -- 27,750 -- 30,450 --",
+     "8 Library Deposit (Refundable) 2500"
+    ]
+   },
+   {
+    "chunk_id": 998,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+    "tokens": 1179,
+    "rows_total": 25,
+    "rows_lost": 4,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 32150 $2000 Rs.55,000 $2000 $2000 Rs.25,150 $2000 $2000 Rs.27,750 $2000 $2000 Rs.30,450 $2000",
+     "8 Library Deposit (Refundable) 2500"
+    ]
+   },
+   {
+    "chunk_id": 1002,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+    "tokens": 1179,
+    "rows_total": 25,
+    "rows_lost": 4,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "Total One Time Fee TOTAL 32150 $4000 Rs.55,000 $4000 $4000 Rs.25,150 $4000 $4000 Rs.27,750 $4000 $4000 Rs.30,450 $4000",
+     "8 Library Deposit (Refundable) 2500"
+    ]
+   },
+   {
+    "chunk_id": 1031,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+    "tokens": 1231,
+    "rows_total": 26,
+    "rows_lost": 4,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 2000         | --           | --           | --           | --           | --           | --           | --           | --           | --           |"
+    ],
+    "probe_rows": [
+     "TOTAL 60,550 19,200 30,000 8,200 19,700 7,500 19,700 7,500 19,700 7,500",
+     "9 Alumni Global Interaction fee 1000 -- -- -- -- -- -- -- -- --"
+    ]
+   },
+   {
+    "chunk_id": 1034,
+    "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+    "tokens": 1230,
+    "rows_total": 26,
+    "rows_lost": 4,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "able)             | 2000         | --           | --           | --           | --           | --           | --           | --           | --           | --           |"
+    ],
+    "probe_rows": [
+     "TOTAL 53,050 11,700 22,500 700 12,200 -- 12,200 -- 12,200 --",
+     "9 Alumni Global Interaction fee 1000 -- -- -- -- -- -- -- -- --"
+    ]
+   },
+   {
+    "chunk_id": 1104,
+    "url": "https://www.nitt.edu/home/about/ataglance/",
+    "tokens": 1514,
+    "rows_total": 12,
+    "rows_lost": 3,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "G).  For Further Details,  **CUET\\_PG:** [https://exams.nta.nic.in/cuet-pg/](https://exams.nta.nic.in/cuet-pg/)                                                                                                                                                                                                                                                                                                                                                                                         |"
+    ],
+    "probe_rows": [
+     "**Total Strength** Programme Total B.Arch. 298 B.Tech. 4379 B.Sc. B.Ed. 118 M.Arch. 37 M.Plan. 14 M.Tech. 1086 M.Sc. 199 MCA 328 MBA 206 MA 39 PG (Diploma) 3 MS (by Research) 36 Ph.D. (FT) 634 Ph.D. (PT) 201 Total 7578",
+     "**Admission to the   MS (By Research) Programme** **a. Full-Time (Project Category)**  Applicable to candidates selected under sponsored research projects undertaken by the faculty of NIT Tiruchirappalli.  **b. Part-Time (Sponsored Category)**  Applicable to candidates employed in organizations with reputed R&amp;D laboratories (public sector, private sector, or multinational companies) and public sector undertakings such as DRDO, ISRO, IGCAR, BHEL, BEL, NLC, etc., that have a Memorandum of Understanding (MoU) with NIT Tiruchirappalli  **MS (By Research):** [https://www.nitt.edu/home/admissions/ms/](https://www.nitt.edu/home/admissions/ms/)"
+    ]
+   },
+   {
+    "chunk_id": 1134,
+    "url": "https://www.nitt.edu/home/academics/transcript_section/Procedure%20to%20obtain%20Transcript.pdf",
+    "tokens": 1168,
+    "rows_total": 9,
+    "rows_lost": 2,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "6. RANK CERTIFICATE* [Rank among the students of a batch in a department] *Document will be issued ONLY to a One copy maximum of 3 copies 30 each. -",
+     "6. RANK CERTIFICATE* [Rank among the students of a batch in a department] *Document will be issued ONLY to a One copy maximum of 3 copies 30 each. -"
+    ]
+   },
+   {
+    "chunk_id": 1154,
+    "url": "https://www.nitt.edu/home/academics/office/",
+    "tokens": 1274,
+    "rows_total": 7,
+    "rows_lost": 1,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " Cancellation ; Data Management, Publication (SCI, SCIE, SCOPUS, ESCI) ; Co-ordination for the conduct of Institute day / Convocation ; Data for Convocation ; Maintenance of Academic Records, Archiving of Academic Records ; Information for RTI / MHRD Queries, NAD ; Any other duty assigned by the Institute.                                                                                                                                                                                                                                                                                                              |"
+    ],
+    "probe_rows": [
+     "<!-- image -->  Dr. Laiju A.R.  Civil Engineering  Associate Dean (Academic)  Phone: +91 431 250 3918  E-Mail : [adacad@nitt.edu](mailto:adacad@nitt.edu)  [Dr. Laiju A.R. profile click here](https://www.nitt.edu/home/academics/departments/civil/faculty/laiju/) Accreditation ; Peer Review ; Senate matters ; NIRF, Academic Reforms ; NAD, Academic Audit ;  Data for Convocation / Institute Day ; Co-ordination for the conduct of Institute day / Convocation ; NAD ; Any other duty assigned by the Institute.",
+     "<!-- image -->  Dr. Laiju A.R.  Civil Engineering  Associate Dean (Academic)  Phone: +91 431 250 3918  E-Mail : [adacad@nitt.edu](mailto:adacad@nitt.edu)  [Dr. Laiju A.R. profile click here](https://www.nitt.edu/home/academics/departments/civil/faculty/laiju/) Accreditation ; Peer Review ; Senate matters ; NIRF, Academic Reforms ; NAD, Academic Audit ;  Data for Convocation / Institute Day ; Co-ordination for the conduct of Institute day / Convocation ; NAD ; Any other duty assigned by the Institute."
+    ]
+   },
+   {
+    "chunk_id": 1185,
+    "url": "https://www.nitt.edu/home/academics/contact_details/",
+    "tokens": 1094,
+    "rows_total": 27,
+    "rows_lost": 1,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "  G.S.S.R Sai Kumar          | Technical Assistant (SG III) | MIS                                        | 3427        | misacademics@nitt.edu                                     |"
+    ],
+    "probe_rows": [
+     "<!-- image -->  Kowsalya K R Office Attendant Office - -",
+     "<!-- image -->  Kowsalya K R Office Attendant Office - -"
+    ]
+   },
+   {
+    "chunk_id": 1301,
+    "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+    "tokens": 1891,
+    "rows_total": 27,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " of mustard biomass with equiatomic iron\u00e2\u20ac\"nickel catalyst and its predictive modeling                                                                                  | Chemosphere                                 | 286            | 131901           |   2022 |"
+    ],
+    "probe_rows": [
+     "P. Rajesh, J.M-Greneche, G. Antilen Jacob, T. Arun and R. Justin Joseyphus Exchange Bias in Chemically Reduced FeCo Alloy Nanostructures *Phys. Stat. Sol. A* 216 1900051 2019",
+     "KS Sivaranjani, GA Jacob, RJ Joseyphus Coercivity and exchange bias in size reduced iron obtained through chemical reduction *J. Magn. Magn. Mater* 513 167228 2020"
+    ]
+   },
+   {
+    "chunk_id": 1302,
+    "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+    "tokens": 2188,
+    "rows_total": 27,
+    "rows_lost": 13,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 245001           |   2008 |"
+    ],
+    "probe_rows": [
+     "C. N. Chinnasamy, B. Jeyadevan, K. Shinoda, K. Tohji, D. J. Djayaprawira, M. Takahashi, R. Justin Joseyphus and A. Narayanasamy Unusually High Coercivity and Critical Single-Domain Size of Nearly Monodispersed CoFe2O4 Nanoparticles Applied Physics Letters 83 2862-2864 2003",
+     "R. Justin Joseyphus, A. Narayanasamy, K. Shinoda, B. Jeyadevan and K. Tohji Synthesis and Magnetic Properties of the Size-Controlled Mn-Zn Ferrite Nanoparticles by Oxidation Method Journal of Physics and Chemistry of Solids 67 1510 2006"
+    ]
+   },
+   {
+    "chunk_id": 1305,
+    "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+    "tokens": 1539,
+    "rows_total": 23,
+    "rows_lost": 7,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " Residual stress analysis using magnetic NDE technique,                                                                                                    | NDE 2011,                                                              |                | NDT                | Chennai,                         |   2011 |"
+    ],
+    "probe_rows": [
+     "Harendra Kumar, J. N. Mohapatra, R. Justin Joseyphus and Amitava Mitra , Assessment of Heat Treatment Behaviour of Modified 9Cr-1Mo Steel Using non-Invasive Magnetic Techniques, NDE2009  NDT Trichy 2009",
+     "E. Sambamurthy, R. K. Roy, A.K. Panda, R. Justin Joseyphus, A.Mitra, Evaluation of the post weld heat treatment in modified 9Cr-1Mo steel weldment by magnetic Barkhausen emission technique, NDE-2010  NDT Kolkata 2010"
+    ]
+   },
+   {
+    "chunk_id": 1454,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1576,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": true,
+    "lost_nontable_sample": [
+     "*Cumulative working days"
+    ],
+    "probe_rows": [
+     "TUE 26 MILAD-UN-NABI * FRI 26 FESTEMBER 26 (38) WED 26 2 nd ASSESSMENT FRI (60) 26  26",
+     "21 FRI  21 MON (16) 21 WED (35) 21 SAT  21 MON (77) 21 THU"
+    ]
+   },
+   {
+    "chunk_id": 1458,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1408,
+    "rows_total": 27,
+    "rows_lost": 6,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " FRI                                           | (15)                                  | 18          | SUN                       | 18 WED      | (55)               | 18 FRI                | (76)                                                                                                                 | 18 MON        |                                           |"
+    ],
+    "probe_rows": [
+     "24 MON 24 THU  (19) 24 SAT 24 TUE  GURU NANAK'S BIRTHDAY 24 THU CLOSURE OF ALL CLASS WORK & FINAL ATTENDANCE SUBMISSION IN MIS COMPILATION OF ATTENDANCE DISPLAY OF PREVENTED & LIST 24 SUN",
+     "22 SAT 22 TUE  (17) 22 THU 1 st ASSESSMENT (36) 22 SUN  22 TUE COMPENSATION ASSESSMENT (78) 22 FRI"
+    ]
+   },
+   {
+    "chunk_id": 1461,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1669,
+    "rows_total": 27,
+    "rows_lost": 10,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " SAT | INDEPENDENCE DAY | 15 TUE      | (47)                 | 15 THU    | (67)                      | 15 SUN    |                                                                                   | 15 TUE     |                                             |"
+    ],
+    "probe_rows": [
+     "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED FINAL ASSESSMENT (LABORATORY) (94) 25 FRI CHRISTMAS",
+     "21 TUE (10) 21 FRI (33) 21 MON (51) 21 WED (70) 21 SAT  21 MON"
+    ]
+   },
+   {
+    "chunk_id": 1463,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1690,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " (81)                                                 | 14 THU              |                                            |"
+    ],
+    "probe_rows": [
+     "25 SAT 25 TUE LAST DATE FOR I CCM (9) 25 FRI FESTEMBER 25 SUN 25 WED CLOSURE OF ALL CLASS WORK (68) 25 FRI CHRISTMAS 25 MON",
+     "20 MON 20 THU (6) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI COMPENSATION ASSESSMENT (66) 20 SUN  20 WED"
+    ]
+   },
+   {
+    "chunk_id": 1465,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1958,
+    "rows_total": 27,
+    "rows_lost": 14,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "MISSION OF CONTROL SHEET |"
+    ],
+    "probe_rows": [
+     "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED PROJECT PHASE (REVIEW III) I 25 FRI CHRISTMAS 25 MON",
+     "19 SUN  19 WED (31) 19 SAT  19 MON (69) 19 THU (91) 19 SAT  19 TUE"
+    ]
+   },
+   {
+    "chunk_id": 1467,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1382,
+    "rows_total": 27,
+    "rows_lost": 8,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": true,
+    "lost_nontable_sample": [
+     "*Cumulative working days"
+    ],
+    "probe_rows": [
+     "MON (9) 21 (10) THU 21 (33) 20 SUN 21 (51) 20 TUE 21 DUSSEHRA (VIJAYADASHMI) 20 FRI 21  SUN 21 WED 21 THU",
+     "18 SAT 18 TUE (30) FRI       18 MON"
+    ]
+   },
+   {
+    "chunk_id": 1469,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1719,
+    "rows_total": 27,
+    "rows_lost": 10,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "25 SAT 26  25 TUE (35) 25 FRI FESTEMBER FESTEMBER 25 SUN 26  25 WED  25 FRI CHRISTMAS 25 MON",
+     "21 TUE (10) 21 FRI (33) 21 MON CLOSURE OF ALL CLASS WORK/COMPILATION OF ATTENDANCE AND DISPLAY OF PREVENTION LIST (51) 21 WED 22  21 SAT  21 MON  21 THU"
+    ]
+   },
+   {
+    "chunk_id": 1471,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1403,
+    "rows_total": 27,
+    "rows_lost": 8,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " STARTS (69)        |                   |                                     |"
+    ],
+    "probe_rows": [
+     "26 SAT  26  WED ASSESSMENT 26 THU ENDS (32) FRI (33) CHRISTMAS MON (74)",
+     "23 WED  23 FRI LATE COURSE REGISTRATION / DE- REGISTRATION ENDS 23 M ON (31) 23 WED (52) 23 SAT"
+    ]
+   },
+   {
+    "chunk_id": 1474,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+    "tokens": 1383,
+    "rows_total": 27,
+    "rows_lost": 6,
+    "nontable_lines_lost": 2,
+    "footnote_or_caption_in_chunk": true,
+    "lost_nontable_sample": [
+     " MON    | CLOSURE OF ALL CLASSWORK / COMPILATION OF ATTENDANCE AND DISPLAY OF PREVENTION LIST (69) |        |                                           |",
+     "*Cumulative working days"
+    ],
+    "probe_rows": [
+     "24 THU  24 SAT  24 TUE GURUNANAK'S BIRTHDAY 24 THU (53) 24 SUN",
+     "22 TUE THU 22 23 FRI (8) 22 SUN 22 TUE (51) 22 FRI (72) (73)"
+    ]
+   },
+   {
+    "chunk_id": 1638,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1535,
+    "rows_total": 27,
+    "rows_lost": 8,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 17 MON | (51)                              | 17 WED | (73)                                                                | 17 SAT |                                           |"
+    ],
+    "probe_rows": [
+     "25 MON ORIENTATION 25 THU (17) 25 SAT  25 TUE (57) 25 THU CHRISTMAS 25 SUN",
+     "22 FRI PHYSICAL REPORTING 22 MON (14) 22 WED 1 st ASSESSMENT (34) 22 SAT  22 MON COMPENSATION ASSESSMENT (76) 22 THU"
+    ]
+   },
+   {
+    "chunk_id": 1624,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1189,
+    "rows_total": 19,
+    "rows_lost": 2,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "1 E-mail: hodphy@nitt.edu, rjustinj@nitt.edu                                  | APIO                                      | All matters relating to Physics Department                        |"
+    ],
+    "probe_rows": [
+     "17. Dr. V. Kumaran, Head Mathematics Tel : 91-431-250 3661 E-mail: hodmaths@nitt.edu, kumaran@nitt.edu APIO All matters relating to Mathematics Department",
+     "17. Dr. V. Kumaran, Head Mathematics Tel : 91-431-250 3661 E-mail: hodmaths@nitt.edu, kumaran@nitt.edu APIO All matters relating to Mathematics Department"
+    ]
+   },
+   {
+    "chunk_id": 1634,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1576,
+    "rows_total": 27,
+    "rows_lost": 10,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "25 MON ORIENTATION 25 THU (17) 25 SAT  25 TUE (57) 25 THU CHRISTMAS 25 SUN",
+     "21 THU PHYSICAL REPORTING 21 SUN FESTEMBER 21 TUE (33) 21 FRI (55) 21 SUN  21 WED"
+    ]
+   },
+   {
+    "chunk_id": 1636,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1725,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 14 SUN      |                                   | 14 TUE    | (67)                                                                | 14 FRI     | (88)                                                 | 14 SUN     |                                                     |"
+    ],
+    "probe_rows": [
+     "25 FRI LATE COURSE DEREGISTRATION ENDS (15) 25 MON (35) 25 THU (55) 25 SAT  25 TUE  25 THU CHRISTMAS",
+     "20 SUN  20 WED 1 st ASSESSMENT (32) 20 SAT FESTEMBER 20 MON DIWALI (Deepavali) 20 THU (92) 20 SAT"
+    ]
+   },
+   {
+    "chunk_id": 1640,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1705,
+    "rows_total": 27,
+    "rows_lost": 10,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "68)                                               | 15 SAT     |                                                                     | 15 MON     | PAC MEETING (B.Sc. B.Ed.)                           |"
+    ],
+    "probe_rows": [
+     "25 FRI LATE COURSE DEREGISTRATION ENDS (15) 25 MON (35) 25 THU (55) 25 SAT  25 TUE STUDENT FEEDBACK SUBMISSION AND HALL TICKET DOWNLOAD (95) 25 THU CHRISTMAS",
+     "21 MON (11) 21 THU (33) 21 SUN FESTEMBER 21 TUE (71) 21 FRI CLOSURE OF ALL CLASS WORK & FINAL ATTENDANCE SUBMISSION IN MIS (93) 21 SUN"
+    ]
+   },
+   {
+    "chunk_id": 1642,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1619,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " SUN     |                                                        | 14 WED     | PONGAL                        |"
+    ],
+    "probe_rows": [
+     "WED 24 24  23 TUE (27) THU (48) SUN  TUE  FRI",
+     "19 SAT 19 (4) 19 FRI FESTEMBER (25) SAT 19  19 WED COMPENSATION ASSESSMENT (65) 19 FRI  19"
+    ]
+   },
+   {
+    "chunk_id": 1644,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 2152,
+    "rows_total": 27,
+    "rows_lost": 16,
+    "nontable_lines_lost": 0,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [],
+    "probe_rows": [
+     "26 SAT  26 TUE (36) 26 FRI (56) 26 SUN  26 WED  26 FRI VACATION FOR FACULTY ENDS 26 MON REPUBLIC DAY",
+     "19 SAT EXAMINATIONS (10) 19 1 st ASSESSMENT 19 FESTEMBER 19  19 WED (91) 19 FRI  19 MON"
+    ]
+   },
+   {
+    "chunk_id": 1646,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 2112,
+    "rows_total": 27,
+    "rows_lost": 13,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 12 FRI        |                                                                             | 12 SUN |                                                  |"
+    ],
+    "probe_rows": [
+     "25 SUN  WED nd WED  SAT  MON  THU / DEREGISTRATION BY STUDENTS ENDS (JULY 2026 SESSION) 25 SAT",
+     "19 MON PROJECT PRELIMINARY REVIEW & LATE REGISTRATION 19 THU (32) 19 THU (49) 19 SUN  19 TUE PAC MEETING (B.Tech./ B.Arch.) (89) 19 FRI  19 SUN"
+    ]
+   },
+   {
+    "chunk_id": 1648,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1906,
+    "rows_total": 27,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 13 WED      | FINAL ASSESSMENT (THEORY) ENDS (85)            | 13 SAT    | SESSION)                                                                    | 13 MON    |                                             |"
+    ],
+    "probe_rows": [
+     "SUN 25 WED  WED  25 SAT  25 MON  THU  25 SAT",
+     "20 TUE (11) 20 FRI PRAGYAN 20 FRI (50) 20 MON (69) 20 WED LAST DATE FOR SUBMISSION OF CONTROL SHEET (90) 20 SAT  20 MON"
+    ]
+   },
+   {
+    "chunk_id": 1650,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1932,
+    "rows_total": 27,
+    "rows_lost": 12,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     " 2026 SESSION COURSES                          |"
+    ],
+    "probe_rows": [
+     "26 MON REPUBLIC DAY 26 THU (27) 26 THU (45) 26 SUN  26 TUE STUDENT FEEDBACK SUBMISSION AND HALL TICKET DOWNLOAD 26 FRI (JULY 2026 SESSION) MUHARRAM 26 SUN",
+     "20 TUE LATE REGISTRATION/ LATE DEREGISTRATION BEGINS (2) 20 FRI PRAGYAN 20 FRI (41) 20 MON (60) 20 WED COMPENSATION ASSESSMENT (81) 20 SAT  20 MON"
+    ]
+   },
+   {
+    "chunk_id": 1652,
+    "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+    "tokens": 1865,
+    "rows_total": 27,
+    "rows_lost": 11,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "ITTFEST             | 14 TUE          | (65)        | 14 THU     | (86)                                                                | 14 SUN |                                                                             | 14 TUE                                           | COURSES REVALUATION FOR JULY 2026 SESSION COURSES |"
+    ],
+    "probe_rows": [
+     "25 SUN 25 WED (35) 25 WED (53) 25 SAT  25 MON COMPILATION OF ATTENDANCE & DISPLAY OF PREVENTED LIST (93) 25 THU COURSE REGISTRATION / DEREGISTRATION BY STUDENTS ENDS (JULY 2026 SESSION) 25 SAT",
+     "20 THU (11) PRAGYAN THU 20 (50) SUN 20 (69) 20 WED COMPENSATION ASSESSMENT (90) 20 SAT  20 MON"
+    ]
+   },
+   {
+    "chunk_id": 1870,
+    "url": "https://www.nitt.edu/home/academics/curriculum/Flexible-Curricula-B.Tech-2019-Onwards-v2.pdf",
+    "tokens": 1053,
+    "rows_total": 16,
+    "rows_lost": 0,
+    "nontable_lines_lost": 1,
+    "footnote_or_caption_in_chunk": false,
+    "lost_nontable_sample": [
+     "in/n oc/courses/noc20/                  | https://nptel.ac.in/ courses/108/105/1           |"
+    ],
+    "probe_rows": []
+   }
+  ]
+ },
+ "probe_results": {
+  "a6-dev-v1/dense": {
+   "n": 98,
+   "found@1": 0.102,
+   "found@5": 0.388,
+   "found@10": 0.541
+  },
+  "a6-dev-v1/hybrid": {
+   "n": 98,
+   "found@1": 0.48,
+   "found@5": 0.847,
+   "found@10": 0.929
+  },
+  "a6-dev-v1/lexical": {
+   "n": 98,
+   "found@1": 0.582,
+   "found@5": 0.837,
+   "found@10": 0.949
+  },
+  "a6-dev-v3chunks/dense": {
+   "n": 98,
+   "found@1": 0.357,
+   "found@5": 0.622,
+   "found@10": 0.755
+  },
+  "a6-dev-v3chunks/hybrid": {
+   "n": 98,
+   "found@1": 0.52,
+   "found@5": 0.796,
+   "found@10": 0.888
+  },
+  "a6-dev-v3chunks/lexical": {
+   "n": 98,
+   "found@1": 0.388,
+   "found@5": 0.673,
+   "found@10": 0.806
+  }
+ },
+ "probes": [
+  {
+   "chunk": 273,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._%20(I)_and_B.Arch._(I)_July_2026.pdf",
+   "q": "26 WED MILAD-UN-NABI * 26 SAT FESTEMBER 26 MON (38) 26 THU 2 nd ASSESSMENT (60) 26 SAT  26 TUE",
+   "ranks": {
+    "a6-dev-v1/dense": 9,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 6,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 273,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._%20(I)_and_B.Arch._(I)_July_2026.pdf",
+   "q": "21 FRI  21 MON (16) 21 WED (35) 21 SAT  21 MON (77) 21 THU",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 403,
+   "url": "https://www.nitt.edu/home/academics/rules/",
+   "q": "[2019   (Amendments)](/home/academics/rules/Amendments_to_PhD-regulations-2019_V2.pdf)",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 5,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 403,
+   "url": "https://www.nitt.edu/home/academics/rules/",
+   "q": "[2018](/home/academics/rules/BTech_Regulations_2018.pdf) [2016 onwards](/home/academics/rules/BArch-Regulations2016.pdf) [2018   (Updated March 2019)](/home/academics/rules/PG-Regulations-2018-Updated-March-2019-v3.pdf) [2018 onwards](/home/academics/rules/MS-regulations-2018-onwards.pdf) [July 2018](/home/academics/rules/PhD-regulations-July-2018.pdf)",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1456,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED  25 FRI CHRISTMAS",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 4,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1456,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "20 MON REGISTRATION FOR SUPPLEMENTARY EXAMINATIONS (9) 20 THU 1 st ASSESSMENT (32) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI (92) 20 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 5,
+    "a6-dev-v1/lexical": 5,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 476,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/",
+   "q": "- [2017](/home/academics/fee_details/ug_fee_structure/B.Arch-Institute-Fee-Structure-for-2017-Batch.pdf) -",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 8,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 8
+   }
+  },
+  {
+   "chunk": 476,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/",
+   "q": "[2018](/home/academics/fee_details/ug_fee_structure/B.Tech-Institute-Fee-Structure-for-2018-Batch.pdf) [2018](/home/academics/fee_details/ug_fee_structure/B.Arch-Institute-Fee-Structure-for-2018-Batch-v4.pdf) -",
+   "ranks": {
+    "a6-dev-v1/dense": 6,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 478,
+   "url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/",
+   "q": "- - [2019](/home/academics/fee_details/pg_fee_structure/MCA-Fee-Structure-for-2019-Admitted-students.pdf) -",
+   "ranks": {
+    "a6-dev-v1/dense": 4,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 6,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 6
+   }
+  },
+  {
+   "chunk": 478,
+   "url": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/",
+   "q": "[2020](/home/academics/fee_details/pg_fee_structure/M.Tech_M.Arch-Fee-Structure-for-2020-Admitted-Students-v3.pdf) [2020](/home/academics/fee_details/pg_fee_structure/M.Sc_M.A-Fee-Structure-for-2020-Admitted-students-v3.pdf) [2020](/home/academics/fee_details/pg_fee_structure/MCA-Fee-Structure-for-2020-Admitted-students-v5.pdf) [2020](/home/academics/fee_details/pg_fee_structure/MBA-Fee-Structure-for-2020-Admitted-students-v3.pdf)",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 971,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_M.Tech.,_M.Arch.,_M.Sc.,_MA_and_MCA_(I)_July_Session_2026.pdf",
+   "q": "25 SAT 25 TUE LAST DATE FOR I CCM (9) 25 FRI FESTEMBER 25 SUN  25 WED CLOSURE OF ALL CLASS WORK (68) 25 FRI CHRISTMAS 25 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 9,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 971,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_M.Tech.,_M.Arch.,_M.Sc.,_MA_and_MCA_(I)_July_Session_2026.pdf",
+   "q": "20 MON 20 THU (6) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI COMPENSATION ASSESSMENT (66) 20 SUN  20 WED",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 861,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+   "q": "Female -only    - 27643  -   90187",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 10,
+    "a6-dev-v3chunks/hybrid": 5,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 861,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+   "q": "-only 5201 7349 - - 10197 10197 - - 39185 39215 - - 66206 66206 - - 7682 13392 - -",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 862,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+   "q": "Architecture Female -only 45  105 - - - - - - 3276 3276 - - 2824 2824 - - 383 383 - -",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 4
+   }
+  },
+  {
+   "chunk": 862,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSAA_CSAB_2025%20Opening%20and%20Closing%20ranks%20(2025).pdf",
+   "q": "Female -only 15899 20713  - - 21844 28320 - - 98114 110623 - - 202573 202573 - - 26585 32343 - -",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 8,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 864,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+   "q": "Female -only 14686 21310 - - 29116 29116 - - 82407 90555 - - 74059 74059 - - - - - - -",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 5,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 10,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 864,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+   "q": "OS Gender -Neutral 1581 4039 45816 45816 4322 5064 - - 12625 15514 89927 89927 21242 31093 - - 4718 6680 69496 69496 69496",
+   "ranks": {
+    "a6-dev-v1/dense": 8,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 4,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 865,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+   "q": "Architecture  Female -only 110 174 - - - - - - 645 645 - - 1838 1838 - - 637 637 - -",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 865,
+   "url": "https://www.nitt.edu/home/admissions/btech/JoSSA-OR-CR-2022.pdf",
+   "q": "Instrumentation and Control Engineering OS Gender -Neutral 10098 15601 229987 229987 15767 19143 - - 55831 84605 - - 57822 96417 - - 17151 23938 360084 360084",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 870,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "TOTAL 1,25,550 62,500 92,950 62,500 95,950 62,500 99,300 62,500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 6,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 4
+   }
+  },
+  {
+   "chunk": 870,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "Total One Time Fee 35300",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 874,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "TOTAL 63,050 -- 30,450 -- 33,450 -- 36,800 --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 6,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 874,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "Total One Time Fee 35300",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 878,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "Total One Time Fee TOTAL 35300 $2000 Rs.63,050 $2000 $2000 Rs.30,450 $2000 $2000 Rs.33,450 $2000 $2000 Rs.36,800 $2000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 878,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "8 Library Deposit (Refundable) 2600",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 882,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "Total One Time Fee TOTAL 35300 $ 4000 Rs.63,050 $ 4000 $ 4000 Rs.30,450 $ 4000 $ 4000 Rs.33,450 $ 4000 $ 4000 Rs.36,800 $ 4000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 882,
+   "url": "https://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202026.pdf",
+   "q": "8 Library Deposit (Refundable) 2600",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 966,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._(II,_IV,_VI_and_VIII)_and_B.Arch._(II,_IV,_VI_and_X)_January_2027_Session.pdf",
+   "q": "26 TUE REPUBLIC DAY 26 FRI 2 nd CCM (37) 26 FRI GOOD FRIDAY 26 MON DOWNLOAD FINAL ASSESSMENT (LABORATORY) (73) 26 WED  26 SAT  26 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 8,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": 6
+   }
+  },
+  {
+   "chunk": 966,
+   "url": "https://www.nitt.edu/home/academics/calendar/Academic_Calendar_B.Tech._(II,_IV,_VI_and_VIII)_and_B.Arch._(II,_IV,_VI_and_X)_January_2027_Session.pdf",
+   "q": "20 WED PROJECT PRELIMINARY REVIEW (12) 20 SAT PRAGYAN 20 SAT  20 TUE (69) 20 THU BUDHA PURNIMA 20 SUN  20 TUE",
+   "ranks": {
+    "a6-dev-v1/dense": 9,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 9,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 979,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "TOTAL 60,450 -- 27,750 -- 30,450 -- 33,450 --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 10,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 979,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "Total One Time Fee 35300",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 983,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "Total One Time Fee TOTAL 35300 $2000 Rs.60,450 $2000 $2000 Rs.27,750 $2000 $2000 Rs.30,450 $2000 $2000 Rs.33,450 $2000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 5,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 983,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "8 Library Deposit (Refundable) 2600",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 987,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "Total One Time Fee TOTAL 35300 $ 4000 Rs.60,450 $ 4000 $ 4000 Rs.27,750 $ 4000 $ 4000 Rs.30,450 $ 4000 $ 4000 Rs.33,450 $ 4000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 6,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 987,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202025.pdf",
+   "q": "8 Library Deposit (Refundable) 2600",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 990,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "TOTAL 1,17,500 62,500 87,650 62,500 90,250 62,500 92,950 62,500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 10,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 5,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 990,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "Total One Time Fee 32150",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 994,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "TOTAL 55,000 -- 25,150 -- 27,750 -- 30,450 --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 8,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 994,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "8 Library Deposit (Refundable) 2500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 998,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "Total One Time Fee TOTAL 32150 $2000 Rs.55,000 $2000 $2000 Rs.25,150 $2000 $2000 Rs.27,750 $2000 $2000 Rs.30,450 $2000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 4,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 998,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "8 Library Deposit (Refundable) 2500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 1002,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "Total One Time Fee TOTAL 32150 $4000 Rs.55,000 $4000 $4000 Rs.25,150 $4000 $4000 Rs.27,750 $4000 $4000 Rs.30,450 $4000",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 5,
+    "a6-dev-v3chunks/hybrid": 7,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1002,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ug_courses_fee_structure/B.Tech%202024.pdf",
+   "q": "8 Library Deposit (Refundable) 2500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 1031,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+   "q": "TOTAL 60,550 19,200 30,000 8,200 19,700 7,500 19,700 7,500 19,700 7,500",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 5,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": 6
+   }
+  },
+  {
+   "chunk": 1031,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+   "q": "9 Alumni Global Interaction fee 1000 -- -- -- -- -- -- -- -- --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1034,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+   "q": "TOTAL 53,050 11,700 22,500 700 12,200 -- 12,200 -- 12,200 --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 9,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": 10
+   }
+  },
+  {
+   "chunk": 1034,
+   "url": "http://www.nitt.edu/home/academics/fees_section/ms_phd_fee_structure/Ph.D._Institute%20Fee%20Structure%20for%202021%20Admitted%20scholars.pdf",
+   "q": "9 Alumni Global Interaction fee 1000 -- -- -- -- -- -- -- -- --",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1104,
+   "url": "https://www.nitt.edu/home/about/ataglance/",
+   "q": "**Total Strength** Programme Total B.Arch. 298 B.Tech. 4379 B.Sc. B.Ed. 118 M.Arch. 37 M.Plan. 14 M.Tech. 1086 M.Sc. 199 MCA 328 MBA 206 MA 39 PG (Diploma) 3 MS (by Research) 36 Ph.D. (FT) 634 Ph.D. (PT) 201 Total 7578",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1104,
+   "url": "https://www.nitt.edu/home/about/ataglance/",
+   "q": "**Admission to the   MS (By Research) Programme** **a. Full-Time (Project Category)**  Applicable to candidates selected under sponsored research projects undertaken by the faculty of NIT Tiruchirappalli.  **b. Part-Time (Sponsored Category)**  Applicable to candidates employed in organizations with reputed R&amp;D laboratories (public sector, private sector, or multinational companies) and public sector undertakings such as DRDO, ISRO, IGCAR, BHEL, BEL, NLC, etc., that have a Memorandum of Understanding (MoU) with NIT Tiruchirappalli  **MS (By Research):** [https://www.nitt.edu/home/admissions/ms/](https://www.nitt.edu/home/admissions/ms/)",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 4,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1134,
+   "url": "https://www.nitt.edu/home/academics/transcript_section/Procedure%20to%20obtain%20Transcript.pdf",
+   "q": "6. RANK CERTIFICATE* [Rank among the students of a batch in a department] *Document will be issued ONLY to a One copy maximum of 3 copies 30 each. -",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1154,
+   "url": "https://www.nitt.edu/home/academics/office/",
+   "q": "<!-- image -->  Dr. Laiju A.R.  Civil Engineering  Associate Dean (Academic)  Phone: +91 431 250 3918  E-Mail : [adacad@nitt.edu](mailto:adacad@nitt.edu)  [Dr. Laiju A.R. profile click here](https://www.nitt.edu/home/academics/departments/civil/faculty/laiju/) Accreditation ; Peer Review ; Senate matters ; NIRF, Academic Reforms ; NAD, Academic Audit ;  Data for Convocation / Institute Day ; Co-ordination for the conduct of Institute day / Convocation ; NAD ; Any other duty assigned by the Institute.",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1185,
+   "url": "https://www.nitt.edu/home/academics/contact_details/",
+   "q": "<!-- image -->  Kowsalya K R Office Attendant Office - -",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": 9,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1301,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "P. Rajesh, J.M-Greneche, G. Antilen Jacob, T. Arun and R. Justin Joseyphus Exchange Bias in Chemically Reduced FeCo Alloy Nanostructures *Phys. Stat. Sol. A* 216 1900051 2019",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1301,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "KS Sivaranjani, GA Jacob, RJ Joseyphus Coercivity and exchange bias in size reduced iron obtained through chemical reduction *J. Magn. Magn. Mater* 513 167228 2020",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1302,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "C. N. Chinnasamy, B. Jeyadevan, K. Shinoda, K. Tohji, D. J. Djayaprawira, M. Takahashi, R. Justin Joseyphus and A. Narayanasamy Unusually High Coercivity and Critical Single-Domain Size of Nearly Monodispersed CoFe2O4 Nanoparticles Applied Physics Letters 83 2862-2864 2003",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1302,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "R. Justin Joseyphus, A. Narayanasamy, K. Shinoda, B. Jeyadevan and K. Tohji Synthesis and Magnetic Properties of the Size-Controlled Mn-Zn Ferrite Nanoparticles by Oxidation Method Journal of Physics and Chemistry of Solids 67 1510 2006",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1305,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "Harendra Kumar, J. N. Mohapatra, R. Justin Joseyphus and Amitava Mitra , Assessment of Heat Treatment Behaviour of Modified 9Cr-1Mo Steel Using non-Invasive Magnetic Techniques, NDE2009  NDT Trichy 2009",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1305,
+   "url": "https://www.nitt.edu/home/academics/departments/physics/Faculty/justin/",
+   "q": "E. Sambamurthy, R. K. Roy, A.K. Panda, R. Justin Joseyphus, A.Mitra, Evaluation of the post weld heat treatment in modified 9Cr-1Mo steel weldment by magnetic Barkhausen emission technique, NDE-2010  NDT Kolkata 2010",
+   "ranks": {
+    "a6-dev-v1/dense": 4,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1454,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "TUE 26 MILAD-UN-NABI * FRI 26 FESTEMBER 26 (38) WED 26 2 nd ASSESSMENT FRI (60) 26  26",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 5,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1454,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "21 FRI  21 MON (16) 21 WED (35) 21 SAT  21 MON (77) 21 THU",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1458,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "24 MON 24 THU  (19) 24 SAT 24 TUE  GURU NANAK'S BIRTHDAY 24 THU CLOSURE OF ALL CLASS WORK & FINAL ATTENDANCE SUBMISSION IN MIS COMPILATION OF ATTENDANCE DISPLAY OF PREVENTED & LIST 24 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1458,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "22 SAT 22 TUE  (17) 22 THU 1 st ASSESSMENT (36) 22 SUN  22 TUE COMPENSATION ASSESSMENT (78) 22 FRI",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 7,
+    "a6-dev-v3chunks/lexical": 8
+   }
+  },
+  {
+   "chunk": 1461,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED FINAL ASSESSMENT (LABORATORY) (94) 25 FRI CHRISTMAS",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": null,
+    "a6-dev-v1/lexical": null,
+    "a6-dev-v3chunks/dense": 6,
+    "a6-dev-v3chunks/hybrid": 10,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1461,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "21 TUE (10) 21 FRI (33) 21 MON (51) 21 WED (70) 21 SAT  21 MON",
+   "ranks": {
+    "a6-dev-v1/dense": 9,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1463,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "25 SAT 25 TUE LAST DATE FOR I CCM (9) 25 FRI FESTEMBER 25 SUN 25 WED CLOSURE OF ALL CLASS WORK (68) 25 FRI CHRISTMAS 25 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 9,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1463,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "20 MON 20 THU (6) 20 SUN  20 TUE DUSSEHRA (VIJAYADASHMI) 20 FRI COMPENSATION ASSESSMENT (66) 20 SUN  20 WED",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1465,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "25 SAT  25 TUE (35) 25 FRI FESTEMBER 25 SUN  25 WED PROJECT PHASE (REVIEW III) I 25 FRI CHRISTMAS 25 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1465,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "19 SUN  19 WED (31) 19 SAT  19 MON (69) 19 THU (91) 19 SAT  19 TUE",
+   "ranks": {
+    "a6-dev-v1/dense": 4,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 8,
+    "a6-dev-v3chunks/hybrid": 8,
+    "a6-dev-v3chunks/lexical": 9
+   }
+  },
+  {
+   "chunk": 1467,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "MON (9) 21 (10) THU 21 (33) 20 SUN 21 (51) 20 TUE 21 DUSSEHRA (VIJAYADASHMI) 20 FRI 21  SUN 21 WED 21 THU",
+   "ranks": {
+    "a6-dev-v1/dense": 4,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1467,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "18 SAT 18 TUE (30) FRI       18 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 5,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1469,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "25 SAT 26  25 TUE (35) 25 FRI FESTEMBER FESTEMBER 25 SUN 26  25 WED  25 FRI CHRISTMAS 25 MON",
+   "ranks": {
+    "a6-dev-v1/dense": 8,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 6,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1469,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "21 TUE (10) 21 FRI (33) 21 MON CLOSURE OF ALL CLASS WORK/COMPILATION OF ATTENDANCE AND DISPLAY OF PREVENTION LIST (51) 21 WED 22  21 SAT  21 MON  21 THU",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 6,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1471,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "26 SAT  26  WED ASSESSMENT 26 THU ENDS (32) FRI (33) CHRISTMAS MON (74)",
+   "ranks": {
+    "a6-dev-v1/dense": 6,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1471,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "23 WED  23 FRI LATE COURSE REGISTRATION / DE- REGISTRATION ENDS 23 M ON (31) 23 WED (52) 23 SAT",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 9,
+    "a6-dev-v1/lexical": 8,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 4,
+    "a6-dev-v3chunks/lexical": 4
+   }
+  },
+  {
+   "chunk": 1474,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "24 THU  24 SAT  24 TUE GURUNANAK'S BIRTHDAY 24 THU (53) 24 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 5,
+    "a6-dev-v1/lexical": 4,
+    "a6-dev-v3chunks/dense": 6,
+    "a6-dev-v3chunks/hybrid": 10,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1474,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute_Calendar_2026-27.pdf",
+   "q": "22 TUE THU 22 23 FRI (8) 22 SUN 22 TUE (51) 22 FRI (72) (73)",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 10,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": 9
+   }
+  },
+  {
+   "chunk": 1638,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 MON ORIENTATION 25 THU (17) 25 SAT  25 TUE (57) 25 THU CHRISTMAS 25 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": null,
+    "a6-dev-v3chunks/dense": 4,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1638,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "22 FRI PHYSICAL REPORTING 22 MON (14) 22 WED 1 st ASSESSMENT (34) 22 SAT  22 MON COMPENSATION ASSESSMENT (76) 22 THU",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 4,
+    "a6-dev-v3chunks/lexical": 8
+   }
+  },
+  {
+   "chunk": 1624,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "17. Dr. V. Kumaran, Head Mathematics Tel : 91-431-250 3661 E-mail: hodmaths@nitt.edu, kumaran@nitt.edu APIO All matters relating to Mathematics Department",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 3,
+    "a6-dev-v3chunks/lexical": 6
+   }
+  },
+  {
+   "chunk": 1634,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 MON ORIENTATION 25 THU (17) 25 SAT  25 TUE (57) 25 THU CHRISTMAS 25 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 7,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": null,
+    "a6-dev-v3chunks/dense": 4,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1634,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "21 THU PHYSICAL REPORTING 21 SUN FESTEMBER 21 TUE (33) 21 FRI (55) 21 SUN  21 WED",
+   "ranks": {
+    "a6-dev-v1/dense": 4,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": null,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1636,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 FRI LATE COURSE DEREGISTRATION ENDS (15) 25 MON (35) 25 THU (55) 25 SAT  25 TUE  25 THU CHRISTMAS",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 7
+   }
+  },
+  {
+   "chunk": 1636,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "20 SUN  20 WED 1 st ASSESSMENT (32) 20 SAT FESTEMBER 20 MON DIWALI (Deepavali) 20 THU (92) 20 SAT",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 8,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1640,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 FRI LATE COURSE DEREGISTRATION ENDS (15) 25 MON (35) 25 THU (55) 25 SAT  25 TUE STUDENT FEEDBACK SUBMISSION AND HALL TICKET DOWNLOAD (95) 25 THU CHRISTMAS",
+   "ranks": {
+    "a6-dev-v1/dense": 6,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 10,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 3
+   }
+  },
+  {
+   "chunk": 1640,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "21 MON (11) 21 THU (33) 21 SUN FESTEMBER 21 TUE (71) 21 FRI CLOSURE OF ALL CLASS WORK & FINAL ATTENDANCE SUBMISSION IN MIS (93) 21 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 9,
+    "a6-dev-v1/lexical": null,
+    "a6-dev-v3chunks/dense": 4,
+    "a6-dev-v3chunks/hybrid": 5,
+    "a6-dev-v3chunks/lexical": 5
+   }
+  },
+  {
+   "chunk": 1642,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "WED 24 24  23 TUE (27) THU (48) SUN  TUE  FRI",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1642,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "19 SAT 19 (4) 19 FRI FESTEMBER (25) SAT 19  19 WED COMPENSATION ASSESSMENT (65) 19 FRI  19",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 6,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1644,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "26 SAT  26 TUE (36) 26 FRI (56) 26 SUN  26 WED  26 FRI VACATION FOR FACULTY ENDS 26 MON REPUBLIC DAY",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 4,
+    "a6-dev-v1/lexical": 2,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": null,
+    "a6-dev-v3chunks/lexical": null
+   }
+  },
+  {
+   "chunk": 1644,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "19 SAT EXAMINATIONS (10) 19 1 st ASSESSMENT 19 FESTEMBER 19  19 WED (91) 19 FRI  19 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 7,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": null,
+    "a6-dev-v3chunks/hybrid": 5,
+    "a6-dev-v3chunks/lexical": 4
+   }
+  },
+  {
+   "chunk": 1646,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 SUN  WED nd WED  SAT  MON  THU / DEREGISTRATION BY STUDENTS ENDS (JULY 2026 SESSION) 25 SAT",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 4,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1646,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "19 MON PROJECT PRELIMINARY REVIEW & LATE REGISTRATION 19 THU (32) 19 THU (49) 19 SUN  19 TUE PAC MEETING (B.Tech./ B.Arch.) (89) 19 FRI  19 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": 3,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1648,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "SUN 25 WED  WED  25 SAT  25 MON  THU  25 SAT",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1648,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "20 TUE (11) 20 FRI PRAGYAN 20 FRI (50) 20 MON (69) 20 WED LAST DATE FOR SUBMISSION OF CONTROL SHEET (90) 20 SAT  20 MON",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 3,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 1,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 6
+   }
+  },
+  {
+   "chunk": 1650,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "26 MON REPUBLIC DAY 26 THU (27) 26 THU (45) 26 SUN  26 TUE STUDENT FEEDBACK SUBMISSION AND HALL TICKET DOWNLOAD 26 FRI (JULY 2026 SESSION) MUHARRAM 26 SUN",
+   "ranks": {
+    "a6-dev-v1/dense": null,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 3,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1650,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "20 TUE LATE REGISTRATION/ LATE DEREGISTRATION BEGINS (2) 20 FRI PRAGYAN 20 FRI (41) 20 MON (60) 20 WED COMPENSATION ASSESSMENT (81) 20 SAT  20 MON",
+   "ranks": {
+    "a6-dev-v1/dense": 2,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 1,
+    "a6-dev-v3chunks/lexical": 1
+   }
+  },
+  {
+   "chunk": 1652,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "25 SUN 25 WED (35) 25 WED (53) 25 SAT  25 MON COMPILATION OF ATTENDANCE & DISPLAY OF PREVENTED LIST (93) 25 THU COURSE REGISTRATION / DEREGISTRATION BY STUDENTS ENDS (JULY 2026 SESSION) 25 SAT",
+   "ranks": {
+    "a6-dev-v1/dense": 8,
+    "a6-dev-v1/hybrid": 2,
+    "a6-dev-v1/lexical": 3,
+    "a6-dev-v3chunks/dense": 5,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 2
+   }
+  },
+  {
+   "chunk": 1652,
+   "url": "https://www.nitt.edu/home/academics/institutecalender/Institute%20Calendar_2025-26.pdf",
+   "q": "20 THU (11) PRAGYAN THU 20 (50) SUN 20 (69) 20 WED COMPENSATION ASSESSMENT (90) 20 SAT  20 MON",
+   "ranks": {
+    "a6-dev-v1/dense": 1,
+    "a6-dev-v1/hybrid": 1,
+    "a6-dev-v1/lexical": 1,
+    "a6-dev-v3chunks/dense": 2,
+    "a6-dev-v3chunks/hybrid": 2,
+    "a6-dev-v3chunks/lexical": 9
+   }
+  }
+ ]
+}

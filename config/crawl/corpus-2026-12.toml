@@ -1,0 +1,140 @@
+# Expanded crawl policy (upper limits approved 2026-12-05; run only after the pilot review).
+allowed_hosts = ["www.nitt.edu", "nitt.edu"]
+institutional_domain = "nitt.edu"   # other *.nitt.edu hosts are recorded, not crawled
+
+# Seeds observed in the legacy crawl data (May 2026); all on the approved host.
+seeds = [
+  "https://www.nitt.edu/",
+  "https://www.nitt.edu/home/admissions/",
+  "https://www.nitt.edu/home/academics/",
+  "https://www.nitt.edu/home/academics/curriculum/",
+  "https://www.nitt.edu/home/academics/departments/",
+  "https://www.nitt.edu/home/academics/scholarships/",
+  "https://www.nitt.edu/home/administration/",
+  "https://www.nitt.edu/home/administration/rules/",
+  "https://www.nitt.edu/home/administration/office/",
+  "https://www.nitt.edu/home/administration/deans/",
+  "https://www.nitt.edu/home/administration/registrar/",
+  "https://www.nitt.edu/home/students/",
+  "https://www.nitt.edu/home/students/facilitiesnservices/",
+  "https://www.nitt.edu/home/id/scholarship/",
+]
+
+user_agent = "NITT-Campus-Assistant-Corpus/0.1 (offline research crawl; 1 req/s)"
+per_host_delay_s = 1.0          # or robots.txt Crawl-delay if longer; one request at a time
+connect_timeout_s = 10.0
+read_timeout_s = 30.0
+max_redirects = 5
+max_depth = 5
+max_fetches = 6000
+max_documents = 4000
+max_total_bytes = 4_000_000_000
+max_run_duration_s = 21600.0     # one invocation
+max_total_duration_s = 21600.0   # summed over all invocations (resumes do not reset it)
+max_attempts = 3
+backoff_base_s = 2.0            # waits of 2 s then 4 s between the 3 attempts
+max_retry_after_s = 60.0        # a longer server-requested wait defers the run instead
+
+# Category rules are below: the first matching rule (in order) wins.
+default_category = "other"
+default_priority = 8
+default_weight = 1
+# http:// links on the allowlisted hosts are fetched over https.
+upgrade_http_to_https = true
+
+allowed_media_types = ["text/html", "application/pdf"]
+
+[max_response_bytes]
+"text/html" = 10_000_000
+"application/pdf" = 60_000_000
+
+# Order: seeds first; then the category with the fewest requests relative to its
+# weight, so every section keeps getting fetched until its queue is empty. Priority only
+# breaks ties (1: circulars, regulations, admissions, fees, hostel, calendar, examinations;
+# 2: scholarships, student services, forms; 3: offices, programmes; 6 departments; 8 other).
+# Department and uncategorised pages are also capped.
+[[categories]]
+name = "departments"
+priority = 6
+weight = 2
+path_keywords = ["/departments/"]
+max_documents = 1200
+
+[[categories]]
+name = "circulars"
+priority = 1
+weight = 3
+path_keywords = ["circular", "notice", "announcement", "notification"]
+
+[[categories]]
+name = "regulations"
+priority = 1
+weight = 2
+path_keywords = ["regulation", "/rules", "ordinance"]
+
+[[categories]]
+name = "admissions"
+priority = 1
+weight = 3
+path_keywords = ["admission", "prospectus"]
+
+[[categories]]
+name = "fees"
+priority = 1
+weight = 3
+path_keywords = ["/fee", "fees", "feestructure"]
+
+[[categories]]
+name = "hostel"
+priority = 1
+weight = 1
+path_keywords = ["hostel"]
+
+[[categories]]
+name = "calendar"
+priority = 1
+weight = 1
+path_keywords = ["calendar"]
+
+[[categories]]
+name = "examinations"
+priority = 1
+weight = 1
+path_keywords = ["exam"]
+
+[[categories]]
+name = "scholarships"
+priority = 2
+weight = 1
+path_keywords = ["scholarship"]
+
+[[categories]]
+name = "students"
+priority = 2
+weight = 2
+path_keywords = ["/students/", "student"]
+
+[[categories]]
+name = "forms"
+priority = 2
+weight = 1
+path_keywords = ["forms", "proforma", "procedure"]
+
+[[categories]]
+name = "administration"
+priority = 3
+weight = 2
+path_keywords = ["/administration/", "office", "dean", "registrar", "contact", "directory"]
+
+[[categories]]
+name = "academics"
+priority = 3
+weight = 2
+path_keywords = ["/academics/", "programme", "program", "curriculum", "syllabus"]
+
+[[categories]]
+name = "other"
+priority = 8
+weight = 1
+path_keywords = []
+max_documents = 1500
